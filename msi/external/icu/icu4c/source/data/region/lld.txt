@@ -5,11 +5,10 @@ lld{
     Countries{
         001{"monn"}
         002{"Africa"}
-        003{"America dl Nord"}
         005{"America dl Süd"}
         009{"Ozeania"}
         011{"Africa ozidentala"}
-        013{"America zentrala"}
+        013{"America Zentrala"}
         014{"Africa orientala"}
         015{"Africa dl Nord"}
         017{"Africa zentrala"}
@@ -34,7 +33,7 @@ lld{
         155{"Europa ozidentala"}
         202{"Africa sot-sahariana"}
         419{"America latina"}
-        AC{"Isola dl'Ascensiun"}
+        AC{"Isola dl’Ascensiun"}
         AD{"Andorra"}
         AE{"Emirac Arabics Unis"}
         AF{"Afghanistan"}
@@ -78,7 +77,7 @@ lld{
         CF{"Republica Zentrafricana"}
         CG{"Congo - Brazzaville"}
         CH{"Svizera"}
-        CI{"Costa d'Avore"}
+        CI{"Costa d’Avore"}
         CK{"Isoles Cook"}
         CL{"Cile"}
         CM{"Camerun"}
@@ -119,7 +118,7 @@ lld{
         GB{"Rëgn Uní"}
         GD{"Grenada"}
         GE{"Georgia"}
-        GF{"Guyana franzeja"}
+        GF{"Guiana franzeja"}
         GG{"Guernsey"}
         GH{"Ghana"}
         GI{"Gibraltar"}
@@ -258,7 +257,7 @@ lld{
         TA{"Tristan da Cunha"}
         TC{"Isoles Turks y Caicos"}
         TD{"Ciad"}
-        TF{"Teritori franzesc dl Süd y dl'Antartica"}
+        TF{"Teritori franzesc dl Süd y dl’Antartica"}
         TG{"Togo"}
         TH{"Thailandia"}
         TJ{"Tajikistan"}
@@ -300,13 +299,11 @@ lld{
     }
     Countries%short{
         GB{"UK"}
-        UN{"ONU"}
-        US{"US"}
     }
     Countries%variant{
         CD{"Congo (Republica Democratica)"}
         CG{"Congo (Republica)"}
-        CZ{"Republica Ceca"}
+        CZ{"Repubblica Ceca"}
         NZ{"Aotearoa (Nöia Zelanda)"}
         SZ{"Swaziland"}
         TL{"Timor Ost"}

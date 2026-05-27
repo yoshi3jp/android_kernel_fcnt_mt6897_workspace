@@ -68,6 +68,7 @@ static bool have_gpu_cached;
 static int last_fbt_weight;
 
 static DEFINE_MUTEX(layering_info_lock);
+static DEFINE_MUTEX(layering_rule_lock);
 
 #define DISP_MML_LAYER_LIMIT 1
 #define DISP_LAYER_RULE_MAX_NUM 1024
@@ -3815,6 +3816,10 @@ static int check_disp_info(struct drm_mtk_layering_info *disp_info)
 		return -1;
 	}
 
+	if (disp_info->disp_idx < 0 || disp_info->disp_idx >= MAX_CRTC) {
+		return -1;
+	}
+
 	for (disp_idx = 0; disp_idx < HRT_DISP_TYPE_NUM; disp_idx++) {
 		int mode = disp_info->disp_mode[disp_idx];
 		int ghead = disp_info->gles_head[disp_idx];
@@ -4659,6 +4664,7 @@ static void check_is_mml_layer(const int disp_idx,
 			mml_dc_layers = true;
 	}
 
+	mutex_lock(&mtk_crtc->mml_cfg_dc_lock);
 	if (mtk_crtc->mml_cfg_dc && mml_dc_layers == false) {
 		for (i = 0; i < MML_MAX_OUTPUTS; i++)
 			kfree(mtk_crtc->mml_cfg_dc->pq_param[i]);
@@ -4669,6 +4675,7 @@ static void check_is_mml_layer(const int disp_idx,
 			__func__, mtk_crtc->is_mml_dc, c->layer_caps,
 			MTK_MML_DISP_DECOUPLE_LAYER);
 	}
+	mutex_unlock(&mtk_crtc->mml_cfg_dc_lock);
 
 	if (disp_info->gles_head[disp_idx] != -1) {
 		int adjusted_gles_head = -1;
@@ -5462,9 +5469,11 @@ int mtk_layering_rule_ioctl(struct drm_device *dev, void *data,
 	struct drm_mtk_layering_info *disp_info_user = data;
 	int ret;
 
+	mutex_lock(&layering_rule_lock);
 	ret = layering_rule_start(disp_info_user, 0, dev);
 	if (ret < 0)
 		DDPPR_ERR("layering_rule_start error:%d\n", ret);
+	mutex_unlock(&layering_rule_lock);
 
 	return 0;
 }

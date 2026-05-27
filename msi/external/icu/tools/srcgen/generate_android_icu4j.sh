@@ -45,7 +45,7 @@ fi
 
 ALLOWLIST_API_FILE=${ICU_SRCGEN_DIR}/allowlisted-public-api.txt
 CORE_PLATFORM_API_FILE=${ICU_SRCGEN_DIR}/core-platform-api.txt
-FLAGGED_API_FILE=${ICU_SRCGEN_DIR}/flagged-api-list.txt
+FLAGGED_API_FILE=${ICU_SRCGEN_DIR}/flagged-api.json
 INTRA_CORE_API_FILE=${ICU_SRCGEN_DIR}/intra-core-api.txt
 UNSUPPORTED_APP_USAGE_FILE=${ICU_SRCGEN_DIR}/unsupported-app-usage.json
 
@@ -67,7 +67,7 @@ if [ -e "${ALLOWLIST_API_FILE}" ]; then
   ICU4J_BASE_COMMAND+=" --hide-non-allowlisted-api ${ALLOWLIST_API_FILE}"
 fi
 if [ -e "${FLAGGED_API_FILE}" ]; then
-  ICU4J_BASE_COMMAND+=" --flagged-api-list ${FLAGGED_API_FILE}"
+  ICU4J_BASE_COMMAND+=" --flagged-api ${FLAGGED_API_FILE}"
 fi
 
 ${ICU4J_BASE_COMMAND} ${INPUT_JAVA_DIRS} ${DEST_SRC_DIR} ${CORE_PLATFORM_API_FILE} ${INTRA_CORE_API_FILE} ${UNSUPPORTED_APP_USAGE_FILE}
@@ -75,7 +75,7 @@ ${ICU4J_BASE_COMMAND} ${INPUT_JAVA_DIRS} ${DEST_SRC_DIR} ${CORE_PLATFORM_API_FIL
 # Copy / transform the resources needed by the android_icu4j code.
 for INPUT_DIR in ${INPUT_RESOURCE_DIRS}; do
   # android_icu4j uses .dat file, not .res files in icudt*
-  RESOURCES=$(find ${INPUT_DIR} -type f -not -path "${INPUT_DIR}/com/ibm/icu/impl/data/icudt*"| egrep -v '(\/package\.html|\/ICUConfig\.properties)' || true )
+  RESOURCES=$(find ${INPUT_DIR} -type f -not -path "${INPUT_DIR}/com/ibm/icu/impl/data/icudata/*"| egrep -v '(\/package\.html|\/ICUConfig\.properties)' || true )
   for RESOURCE in ${RESOURCES}; do
     SOURCE_DIR=$(dirname ${RESOURCE})
     RELATIVE_SOURCE_DIR=$(echo ${SOURCE_DIR} | sed "s,${INPUT_DIR}/,,")

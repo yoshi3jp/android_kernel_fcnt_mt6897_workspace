@@ -13,22 +13,18 @@ lld{
     }
     unitsNarrow{
         coordinate{
-            east{"{0}O"}
-            north{"{0}N"}
-            south{"{0}S"}
-            west{"{0}V"}
-        }
-    }
-    unitsShort{
-        compound{
-            per{"{0} / {1}"}
-        }
-        coordinate{
             dnam{"direziun"}
             east{"{0} O"}
             north{"{0} N"}
             south{"{0} S"}
             west{"{0} V"}
+        }
+    }
+    unitsShort{
+        coordinate{
+            dnam{"direziun"}
+            east{"{0}O"}
+            west{"{0}V"}
         }
     }
 }

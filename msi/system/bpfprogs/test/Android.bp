@@ -21,28 +21,4 @@ package {
 bpf {
     name: "bpfLoadTpProg.o",
     srcs: ["bpfLoadTpProg.c"],
-    cflags: [
-        "-Wall",
-        "-Werror",
-    ],
-}
-
-bpf {
-    name: "bpfLoadTpProgBtf.o",
-    srcs: ["bpfLoadTpProgBtf.c"],
-    btf: true,
-    cflags: [
-        "-Wall",
-        "-Werror",
-    ],
-}
-
-cc_library {
-    name: "lib_mock_bpf",
-    srcs: ["mock_bpf.cpp"],
-    header_libs: ["bpf_prog_headers"],
-    cflags: [
-        "-Wall",
-        "-Werror",
-    ],
 }

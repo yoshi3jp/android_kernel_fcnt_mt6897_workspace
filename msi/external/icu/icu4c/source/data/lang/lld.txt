@@ -37,13 +37,15 @@ lld{
         cy{"galesc"}
         da{"danesc"}
         de{"todësch"}
-        de_AT{"todësch dl'Austria"}
+        de_AT{"todësch dl’Austria"}
         de_CH{"todësch standard dla Svizera"}
         dv{"divehi"}
         dz{"dzongkha"}
         ee{"ewe"}
         el{"grech"}
         en{"inglesc"}
+        en_GB{"inglesc (UK)"}
+        en_US{"inglesc (USA)"}
         eo{"esperanto"}
         es{"spagnol"}
         et{"eston"}
@@ -67,6 +69,7 @@ lld{
         ha{"haussa"}
         he{"ebraich"}
         hi{"hindi"}
+        hi_Latn{"hindi (latin)"}
         ho{"hiri motu"}
         hr{"croat"}
         ht{"creolich de Haiti"}
@@ -121,11 +124,9 @@ lld{
         ms{"malesc"}
         mt{"maltesc"}
         my{"birmanich"}
-        na{"nauru"}
         nb{"norvegesc bokmål"}
         nd{"ndebele dl nord"}
         ne{"nepalesc"}
-        ng{"ndonga"}
         nl{"neerlandesc"}
         nl_BE{"flamesc"}
         nn{"norvegesc nynorsk"}
@@ -211,10 +212,6 @@ lld{
     Languages%menu{
         zh{"cinesc (mandarin)"}
     }
-    Languages%short{
-        en_GB{"inglesc (UK)"}
-        en_US{"inglesc (USA)"}
-    }
     Languages%variant{
         hi_Latn{"hinglish"}
     }
@@ -252,10 +249,5 @@ lld{
         language{"Lingaz: {0}"}
         script{"Scritöra: {0}"}
         territory{"Area geografica: {0}"}
-    }
-    localeDisplayPattern{
-        keyTypePattern{"{0}: {1}"}
-        pattern{"{0} ({1})"}
-        separator{"{0}, {1}"}
     }
 }

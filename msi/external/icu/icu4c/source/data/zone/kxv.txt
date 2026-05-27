@@ -862,7 +862,7 @@ kxv{
             ec{"ṭomsk"}
         }
         "Asia:Ulaanbaatar"{
-            ec{"ulanbaṭar"}
+            ec{"ulanbaṭar"}
         }
         "Asia:Urumqi"{
             ec{"urumci"}
@@ -1434,7 +1434,7 @@ kxv{
             ls{"cili mānānka belā"}
         }
         "meta:China"{
-            ld{"cin delāiṭ belā"}
+            ld{"cin delāiṭ belā"}
             lg{"cin belā"}
             ls{"cin mānānka belā"}
         }
@@ -1597,9 +1597,12 @@ kxv{
             ls{"ijarāīl mānānka belā"}
         }
         "meta:Japan"{
-            ld{"jāpān ḍelāiṭ belā"}
+            ld{"jāpān ḍelāiṭ belā"}
             lg{"jāpān belā"}
             ls{"jāpān mānānka belā"}
+        }
+        "meta:Kazakhstan"{
+            ls{"kājākstān belā"}
         }
         "meta:Kazakhstan_Eastern"{
             ls{"weḍāhapu kājākstān belā"}

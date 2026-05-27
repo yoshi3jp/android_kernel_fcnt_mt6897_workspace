@@ -463,9 +463,6 @@ kxv_Telu{
         "America:New_York"{
             ec{"న్యూయార్క్"}
         }
-        "America:Nipigon"{
-            ec{"నిపిగోన్"}
-        }
         "America:Nome"{
             ec{"నోమ్"}
         }
@@ -487,9 +484,6 @@ kxv_Telu{
         "America:Panama"{
             ec{"పనామా"}
         }
-        "America:Pangnirtung"{
-            ec{"పాంగ్‌నీర్‌టుంగ్"}
-        }
         "America:Paramaribo"{
             ec{"పరామారిబో"}
         }
@@ -510,9 +504,6 @@ kxv_Telu{
         }
         "America:Punta_Arenas"{
             ec{"పుంటా అరీనస్"}
-        }
-        "America:Rainy_River"{
-            ec{"రెయినీ రివర్"}
         }
         "America:Rankin_Inlet"{
             ec{"రన్‌కిన్ ఇన్‌లెట్"}
@@ -577,9 +568,6 @@ kxv_Telu{
         "America:Thule"{
             ec{"థులే"}
         }
-        "America:Thunder_Bay"{
-            ec{"థండర్ బే"}
-        }
         "America:Tijuana"{
             ec{"టిజువానా"}
         }
@@ -600,9 +588,6 @@ kxv_Telu{
         }
         "America:Yakutat"{
             ec{"యకుటాట్"}
-        }
-        "America:Yellowknife"{
-            ec{"ఎల్లోనైఫ్"}
         }
         "Antarctica:Casey"{
             ec{"కేసీ"}
@@ -693,9 +678,6 @@ kxv_Telu{
         }
         "Asia:Chita"{
             ec{"చితా"}
-        }
-        "Asia:Choibalsan"{
-            ec{"చోయిబాల్సన్"}
         }
         "Asia:Colombo"{
             ec{"కొలంబో"}
@@ -920,16 +902,13 @@ kxv_Telu{
             ec{"స్టాన్లీ"}
         }
         "Australia:Adelaide"{
-            ec{"అడెలైడ్"}
+            ec{"<exemplarCity>అడెలైడ్</exemplarCity>"}
         }
         "Australia:Brisbane"{
             ec{"బ్రిస్‌బెయిన్"}
         }
         "Australia:Broken_Hill"{
             ec{"బ్రోకెన్ హిల్"}
-        }
-        "Australia:Currie"{
-            ec{"కర్రీ"}
         }
         "Australia:Darwin"{
             ec{"డార్విన్"}
@@ -1113,9 +1092,6 @@ kxv_Telu{
         "Europe:Ulyanovsk"{
             ec{"ఉల్యనోవ్స్క్"}
         }
-        "Europe:Uzhgorod"{
-            ec{"ఉజ్‌హోరోడ్"}
-        }
         "Europe:Vaduz"{
             ec{"వాడుజ్"}
         }
@@ -1136,9 +1112,6 @@ kxv_Telu{
         }
         "Europe:Zagreb"{
             ec{"జాగ్రెబ్"}
-        }
-        "Europe:Zaporozhye"{
-            ec{"జపరోజై"}
         }
         "Europe:Zurich"{
             ec{"జ్యూరిచ్"}
@@ -1194,9 +1167,6 @@ kxv_Telu{
         "Pacific:Efate"{
             ec{"ఇఫేట్"}
         }
-        "Pacific:Enderbury"{
-            ec{"ఎండర్బెరీ"}
-        }
         "Pacific:Fakaofo"{
             ec{"ఫాకోఫో"}
         }
@@ -1217,14 +1187,6 @@ kxv_Telu{
         }
         "Pacific:Guam"{
             ec{"గ్వామ్"}
-        }
-        "Pacific:Honolulu"{
-            ec{"హోనోలులు"}
-            sg{"HST"}
-            ss{"HST"}
-        }
-        "Pacific:Johnston"{
-            ec{"జాన్సటన్"}
         }
         "Pacific:Kanton"{
             ec{"కాంటన్"}
@@ -1447,11 +1409,6 @@ kxv_Telu{
             lg{"చైనా సమయం"}
             ls{"చైనా ప్రామాణిక సమయం"}
         }
-        "meta:Choibalsan"{
-            ld{"చోయిబల్సాన్ వేసవి సమయం"}
-            lg{"చోయిబల్సాన్ సమయం"}
-            ls{"చోయిబల్సాన్ ప్రామాణిక సమయం"}
-        }
         "meta:Christmas"{
             ls{"క్రిస్మస్ దీవి సమయం"}
         }
@@ -1611,6 +1568,9 @@ kxv_Telu{
             lg{"జపాన్ సమయం"}
             ls{"జపాన్ ప్రామాణిక సమయం"}
         }
+        "meta:Kazakhstan"{
+            ls{"కజకి‌స్తాన్ సమయం"}
+        }
         "meta:Kazakhstan_Eastern"{
             ls{"తూర్పు కజకి‌స్తాన్ సమయం"}
         }
@@ -1641,9 +1601,6 @@ kxv_Telu{
             lg{"లార్డ్ హోవ్ సమయం"}
             ls{"లార్డ్ హోవ్ ప్రామాణిక సమయం"}
         }
-        "meta:Macquarie"{
-            ls{"మాక్క్వారీ దీవి సమయం"}
-        }
         "meta:Magadan"{
             ld{"మగడాన్ వేసవి సమయం"}
             lg{"మగడాన్ సమయం"}
@@ -1668,11 +1625,6 @@ kxv_Telu{
         }
         "meta:Mawson"{
             ls{"మాసన్ సమయం"}
-        }
-        "meta:Mexico_Northwest"{
-            ld{"వాయువ్య మెక్సికో పగటి వెలుతురు సమయం"}
-            lg{"వాయువ్య మెక్సికో సమయం"}
-            ls{"వాయువ్య మెక్సికో ప్రామాణిక సమయం"}
         }
         "meta:Mexico_Pacific"{
             ld{"మెక్సికన్ పసిఫిక్ పగటి వెలుతురు సమయం"}

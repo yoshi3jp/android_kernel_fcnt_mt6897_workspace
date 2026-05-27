@@ -253,7 +253,6 @@ ar_XB{
         gmh{"؜‮Middle‬؜ ؜‮High‬؜ ؜‮German‬؜"}
         gn{"؜‮Guarani‬؜"}
         goh{"؜‮Old‬؜ ؜‮High‬؜ ؜‮German‬؜"}
-        gom{"؜‮Goan‬؜ ؜‮Konkani‬؜"}
         gon{"؜‮Gondi‬؜"}
         gor{"؜‮Gorontalo‬؜"}
         got{"؜‮Gothic‬؜"}
@@ -724,6 +723,9 @@ ar_XB{
         yue{"؜‮Chinese‬؜, ؜‮Cantonese‬؜"}
         zh{"؜‮Chinese‬؜, ؜‮Mandarin‬؜"}
     }
+    Languages%official{
+        mus{"؜‮Mvskoke‬؜"}
+    }
     Languages%short{
         az{"؜‮Azeri‬؜"}
         en_GB{"؜‮UK‬؜ ؜‮English‬؜"}
@@ -782,6 +784,7 @@ ar_XB{
         Elba{"؜‮Elbasan‬؜"}
         Elym{"؜‮Elymaic‬؜"}
         Ethi{"؜‮Ethiopic‬؜"}
+        Gara{"؜‮Garay‬؜"}
         Geok{"؜‮Georgian‬؜ ؜‮Khutsuri‬؜"}
         Geor{"؜‮Georgian‬؜"}
         Glag{"؜‮Glagolitic‬؜"}
@@ -791,6 +794,7 @@ ar_XB{
         Gran{"؜‮Grantha‬؜"}
         Grek{"؜‮Greek‬؜"}
         Gujr{"؜‮Gujarati‬؜"}
+        Gukh{"؜‮Gurung‬؜ ؜‮Khema‬؜"}
         Guru{"؜‮Gurmukhi‬؜"}
         Hanb{"؜‮Han‬؜ ؜‮with‬؜ ؜‮Bopomofo‬؜"}
         Hang{"؜‮Hangul‬؜"}
@@ -822,6 +826,7 @@ ar_XB{
         Knda{"؜‮Kannada‬؜"}
         Kore{"؜‮Korean‬؜"}
         Kpel{"؜‮Kpelle‬؜"}
+        Krai{"؜‮Kirat‬؜ ؜‮Rai‬؜"}
         Kthi{"؜‮Kaithi‬؜"}
         Lana{"؜‮Lanna‬؜"}
         Laoo{"؜‮Lao‬؜"}
@@ -864,6 +869,7 @@ ar_XB{
         Nshu{"؜‮Nüshu‬؜"}
         Ogam{"؜‮Ogham‬؜"}
         Olck{"؜‮Ol‬؜ ؜‮Chiki‬؜"}
+        Onao{"؜‮Ol‬؜ ؜‮Onal‬؜"}
         Orkh{"؜‮Orkhon‬؜"}
         Orya{"؜‮Odia‬؜"}
         Osge{"؜‮Osage‬؜"}
@@ -899,6 +905,7 @@ ar_XB{
         Sora{"؜‮Sora‬؜ ؜‮Sompeng‬؜"}
         Soyo{"؜‮Soyombo‬؜"}
         Sund{"؜‮Sundanese‬؜"}
+        Sunu{"؜‮Sunuwar‬؜"}
         Sylo{"؜‮Syloti‬؜ ؜‮Nagri‬؜"}
         Syrc{"؜‮Syriac‬؜"}
         Syre{"؜‮Estrangelo‬؜ ؜‮Syriac‬؜"}
@@ -920,7 +927,9 @@ ar_XB{
         Tibt{"؜‮Tibetan‬؜"}
         Tirh{"؜‮Tirhuta‬؜"}
         Tnsa{"؜‮Tangsa‬؜"}
+        Todr{"؜‮Todhri‬؜"}
         Toto{"؜‮Toto‬؜"}
+        Tutg{"؜‮Tulu‬؜-؜‮Tigalari‬؜"}
         Ugar{"؜‮Ugaritic‬؜"}
         Vaii{"؜‮Vai‬؜"}
         Visp{"؜‮Visible‬؜ ؜‮Speech‬؜"}
@@ -1231,12 +1240,14 @@ ar_XB{
             ethi{"؜‮Ethiopic‬؜ ؜‮Numerals‬؜"}
             finance{"؜‮Financial‬؜ ؜‮Numerals‬؜"}
             fullwide{"؜‮Full‬؜-؜‮Width‬؜ ؜‮Digits‬؜"}
+            gara{"؜‮Garay‬؜ ؜‮Digits‬؜"}
             geor{"؜‮Georgian‬؜ ؜‮Numerals‬؜"}
             gong{"؜‮Gunjala‬؜ ؜‮Gondi‬؜ ؜‮digits‬؜"}
             gonm{"؜‮Masaram‬؜ ؜‮Gondi‬؜ ؜‮digits‬؜"}
             grek{"؜‮Greek‬؜ ؜‮Numerals‬؜"}
             greklow{"؜‮Greek‬؜ ؜‮Lowercase‬؜ ؜‮Numerals‬؜"}
             gujr{"؜‮Gujarati‬؜ ؜‮Digits‬؜"}
+            gukh{"؜‮Gurung‬؜ ؜‮Khema‬؜ ؜‮Digits‬؜"}
             guru{"؜‮Gurmukhi‬؜ ؜‮Digits‬؜"}
             hanidays{"؜‮Chinese‬؜ ؜‮Calendar‬؜ ؜‮Day‬؜-؜‮of‬؜-؜‮Month‬؜ ؜‮Numerals‬؜"}
             hanidec{"؜‮Chinese‬؜ ؜‮Decimal‬؜ ؜‮Numerals‬؜"}
@@ -1255,6 +1266,7 @@ ar_XB{
             kawi{"؜‮Kawi‬؜ ؜‮Digits‬؜"}
             khmr{"؜‮Khmer‬؜ ؜‮Digits‬؜"}
             knda{"؜‮Kannada‬؜ ؜‮Digits‬؜"}
+            krai{"؜‮Kirat‬؜ ؜‮Rai‬؜ ؜‮Digits‬؜"}
             lana{"؜‮Tai‬؜ ؜‮Tham‬؜ ؜‮Hora‬؜ ؜‮Digits‬؜"}
             lanatham{"؜‮Tai‬؜ ؜‮Tham‬؜ ؜‮Tham‬؜ ؜‮Digits‬؜"}
             laoo{"؜‮Lao‬؜ ؜‮Digits‬؜"}
@@ -1272,6 +1284,8 @@ ar_XB{
             mroo{"؜‮Mro‬؜ ؜‮Digits‬؜"}
             mtei{"؜‮Meetei‬؜ ؜‮Mayek‬؜ ؜‮Digits‬؜"}
             mymr{"؜‮Myanmar‬؜ ؜‮Digits‬؜"}
+            mymrepka{"؜‮Myanmar‬؜ ؜‮Eastern‬؜ ؜‮Pwo‬؜ ؜‮Karen‬؜ ؜‮Digits‬؜"}
+            mymrpao{"؜‮Myanmar‬؜ ؜‮Pao‬؜ ؜‮Digits‬؜"}
             mymrshan{"؜‮Myanmar‬؜ ؜‮Shan‬؜ ؜‮Digits‬؜"}
             mymrtlng{"؜‮Myanmar‬؜ ؜‮Tai‬؜ ؜‮Laing‬؜ ؜‮Digits‬؜"}
             nagm{"؜‮Nag‬؜ ؜‮Mundari‬؜ ؜‮Digits‬؜"}
@@ -1279,8 +1293,10 @@ ar_XB{
             newa{"؜‮Newa‬؜ ؜‮Digits‬؜"}
             nkoo{"؜‮N‬؜’؜‮Ko‬؜ ؜‮Digits‬؜"}
             olck{"؜‮Ol‬؜ ؜‮Chiki‬؜ ؜‮Digits‬؜"}
+            onao{"؜‮Ol‬؜ ؜‮Onal‬؜ ؜‮Digits‬؜"}
             orya{"؜‮Odia‬؜ ؜‮Digits‬؜"}
             osma{"؜‮Osmanya‬؜ ؜‮Digits‬؜"}
+            outlined{"؜‮Outlined‬؜ ؜‮Digits‬؜"}
             rohg{"؜‮Hanifi‬؜ ؜‮Rohingya‬؜ ؜‮digits‬؜"}
             roman{"؜‮Roman‬؜ ؜‮Numerals‬؜"}
             romanlow{"؜‮Roman‬؜ ؜‮Lowercase‬؜ ؜‮Numerals‬؜"}
@@ -1291,6 +1307,7 @@ ar_XB{
             sinh{"؜‮Sinhala‬؜ ؜‮Lith‬؜ ؜‮Digits‬؜"}
             sora{"؜‮Sora‬؜ ؜‮Sompeng‬؜ ؜‮Digits‬؜"}
             sund{"؜‮Sundanese‬؜ ؜‮Digits‬؜"}
+            sunu{"؜‮Sunuwar‬؜ ؜‮Digits‬؜"}
             takr{"؜‮Takri‬؜ ؜‮Digits‬؜"}
             talu{"؜‮New‬؜ ؜‮Tai‬؜ ؜‮Lue‬؜ ؜‮Digits‬؜"}
             taml{"؜‮Traditional‬؜ ؜‮Tamil‬؜ ؜‮Numerals‬؜"}

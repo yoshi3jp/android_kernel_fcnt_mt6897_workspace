@@ -21,7 +21,6 @@ filegroup {
         "java/src/android/net/http/DnsOptions.java",
         "java/src/android/net/http/HeaderBlock.java",
         "java/src/android/net/http/HttpEngine.java",
-        "java/src/android/net/http/IHttpEngineBuilder.java",
         "java/src/android/net/http/HttpException.java",
         "java/src/android/net/http/InlineExecutionProhibitedException.java",
         "java/src/android/net/http/NetworkException.java",
@@ -37,17 +36,47 @@ filegroup {
     ],
 }
 
+java_genrule {
+    name: "httpclient_classes_java",
+    tool_files: [
+        ":httpclient_impl_internal{.jar}",
+        "package_prefix_exclude.txt",
+        "preloading_exclude.txt",
+    ],
+    tools: [
+        "jar-classes-collector",
+    ],
+    out: ["HttpEngineJavaClasses.java"],
+    cmd: "$(location jar-classes-collector) " +
+        "$(location :httpclient_impl_internal{.jar}) " +
+        "--prefix android.net.connectivity " +
+        "--prefix-excludes $(location package_prefix_exclude.txt) " +
+        "--excludes $(location preloading_exclude.txt) " +
+        "--java-package android.net.http " +
+        "--output $(out)",
+    visibility: [
+        "//external/cronet:__subpackages__",
+    ],
+}
+
 java_library {
     name: "httpclient_api",
     srcs: [
         ":httpclient_api_sources",
-        ":cronet_aml_components_cronet_android_interface_api_version",
+    ],
+    defaults: [
+        "cronet_aml_components_cronet_android_api_version",
     ],
     libs: [
         "androidx.annotation_annotation",
         "framework-annotations-lib",
         "framework-connectivity.stubs.module_lib",
         "cronet_aml_api_java",
+        "cronet_aml_java",
+        "httpclient_impl",
+    ],
+    static_libs: [
+        "com.android.net.http.flags-aconfig-java",
     ],
     sdk_version: "module_current",
     visibility: [
@@ -57,12 +86,29 @@ java_library {
 
 java_library {
     name: "httpclient_impl",
+    srcs: [":httpclient_classes_java"],
+    static_libs: ["httpclient_impl_internal"],
+    sdk_version: "module_current",
+    min_sdk_version: "30",
+    visibility: [
+        "//packages/modules/Connectivity:__subpackages__",
+        "//external/cronet:__subpackages__",
+    ],
+    apex_available: [
+        "com.android.tethering",
+    ],
+}
+
+java_library {
+    name: "httpclient_impl_internal",
     srcs: [
         "java/src/android/net/http/*Wrapper.java",
+        "java/src/android/net/http/IHttpEngineBuilder.java",
+        "java/src/android/net/http/HeaderBlockImpl.java",
         "java/src/android/net/http/CronetExceptionTranslationUtils.java",
     ],
     libs: [
-        "httpclient_api",
+        "framework-connectivity.stubs",
         "androidx.annotation_annotation",
         "framework-annotations-lib",
         "framework-connectivity.stubs.module_lib",
@@ -79,4 +125,10 @@ java_library {
     apex_available: [
         "com.android.tethering",
     ],
+}
+
+filegroup {
+    name: "remove_gen_jni_jarjar_rules",
+    srcs: ["tools/remove-gen-jni-jarjar-rules.txt"],
+    visibility: ["//external/cronet:__subpackages__"],
 }

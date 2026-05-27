@@ -23,7 +23,6 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.greaterThan;
-import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;
 import static org.junit.Assert.assertSame;
 import static org.junit.Assert.assertTrue;
@@ -32,8 +31,6 @@ import android.content.Context;
 import android.net.http.HeaderBlock;
 import android.net.http.HttpEngine;
 import android.net.http.HttpException;
-import android.net.http.InlineExecutionProhibitedException;
-import android.net.http.UploadDataProvider;
 import android.net.http.UrlRequest;
 import android.net.http.UrlRequest.Status;
 import android.net.http.UrlResponseInfo;
@@ -52,22 +49,18 @@ import androidx.test.core.app.ApplicationProvider;
 import com.android.testutils.DevSdkIgnoreRule;
 import com.android.testutils.DevSdkIgnoreRunner;
 
-import com.google.common.base.Strings;
-
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 
-import java.net.URLEncoder;
 import java.nio.ByteBuffer;
-import java.nio.charset.StandardCharsets;
+import java.util.AbstractMap;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.BlockingQueue;
-import java.util.concurrent.Executor;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import java.util.stream.Collectors;
@@ -76,8 +69,6 @@ import java.util.stream.Stream;
 @RunWith(DevSdkIgnoreRunner.class)
 @DevSdkIgnoreRule.IgnoreUpTo(Build.VERSION_CODES.R)
 public class UrlRequestTest {
-    private static final Executor DIRECT_EXECUTOR = Runnable::run;
-
     private TestUrlRequestCallback mCallback;
     private HttpCtsTestServer mTestServer;
     private HttpEngine mHttpEngine;
@@ -142,85 +133,9 @@ public class UrlRequestTest {
     }
 
     @Test
-    public void testUrlRequestPost_EchoRequestBody() {
-        String testData = "test";
-        UrlRequest.Builder builder = createUrlRequestBuilder(mTestServer.getEchoBodyUrl());
-
-        UploadDataProvider dataProvider = UploadDataProviders.create(testData);
-        builder.setUploadDataProvider(dataProvider, mCallback.getExecutor());
-        builder.addHeader("Content-Type", "text/html");
-        builder.build().start();
-        mCallback.expectCallback(ResponseStep.ON_SUCCEEDED);
-
-        assertOKStatusCode(mCallback.mResponseInfo);
-        assertEquals(testData, mCallback.mResponseAsString);
-    }
-
-    @Test
     public void testUrlRequestFail_FailedCalled() {
         createUrlRequestBuilder("http://0.0.0.0:0/").build().start();
         mCallback.expectCallback(ResponseStep.ON_FAILED);
-    }
-
-    @Test
-    public void testUrlRequest_directExecutor_allowed() throws InterruptedException {
-        TestUrlRequestCallback callback = new TestUrlRequestCallback();
-        callback.setAllowDirectExecutor(true);
-        UrlRequest.Builder builder = mHttpEngine.newUrlRequestBuilder(
-                mTestServer.getEchoBodyUrl(), DIRECT_EXECUTOR, callback);
-        UploadDataProvider dataProvider = UploadDataProviders.create("test");
-        builder.setUploadDataProvider(dataProvider, DIRECT_EXECUTOR);
-        builder.addHeader("Content-Type", "text/plain;charset=UTF-8");
-        builder.setDirectExecutorAllowed(true);
-        builder.build().start();
-        callback.blockForDone();
-
-        if (callback.mOnErrorCalled) {
-            throw new AssertionError("Expected no exception", callback.mError);
-        }
-
-        assertEquals(200, callback.mResponseInfo.getHttpStatusCode());
-        assertEquals("test", callback.mResponseAsString);
-    }
-
-    @Test
-    public void testUrlRequest_directExecutor_disallowed_uploadDataProvider() throws Exception {
-        TestUrlRequestCallback callback = new TestUrlRequestCallback();
-        // This applies just locally to the test callback, not to SUT
-        callback.setAllowDirectExecutor(true);
-
-        UrlRequest.Builder builder = mHttpEngine.newUrlRequestBuilder(
-                mTestServer.getEchoBodyUrl(), Executors.newSingleThreadExecutor(), callback);
-        UploadDataProvider dataProvider = UploadDataProviders.create("test");
-
-        builder.setUploadDataProvider(dataProvider, DIRECT_EXECUTOR)
-                .addHeader("Content-Type", "text/plain;charset=UTF-8")
-                .build()
-                .start();
-        callback.blockForDone();
-
-        assertTrue(callback.mOnErrorCalled);
-        assertTrue(callback.mError.getCause() instanceof InlineExecutionProhibitedException);
-    }
-
-    @Test
-    public void testUrlRequest_directExecutor_disallowed_responseCallback() throws Exception {
-        TestUrlRequestCallback callback = new TestUrlRequestCallback();
-        // This applies just locally to the test callback, not to SUT
-        callback.setAllowDirectExecutor(true);
-
-        UrlRequest.Builder builder = mHttpEngine.newUrlRequestBuilder(
-                mTestServer.getEchoBodyUrl(), DIRECT_EXECUTOR, callback);
-        UploadDataProvider dataProvider = UploadDataProviders.create("test");
-
-        builder.setUploadDataProvider(dataProvider, Executors.newSingleThreadExecutor())
-                .addHeader("Content-Type", "text/plain;charset=UTF-8")
-                .build()
-                .start();
-        callback.blockForDone();
-
-        assertTrue(callback.mOnErrorCalled);
-        assertTrue(callback.mError.getCause() instanceof InlineExecutionProhibitedException);
     }
 
     @Test
@@ -311,31 +226,6 @@ public class UrlRequestTest {
     }
 
     @Test
-    public void testUrlRequestPost_withRedirect() throws Exception {
-        String body = Strings.repeat(
-                "Hello, this is a really interesting body, so write this 100 times.", 100);
-
-        String redirectUrlParameter =
-                URLEncoder.encode(mTestServer.getEchoBodyUrl(), "UTF-8");
-        createUrlRequestBuilder(
-                String.format(
-                        "%s/alt_redirect?dest=%s&statusCode=307",
-                        mTestServer.getBaseUri(),
-                        redirectUrlParameter))
-                .setHttpMethod("POST")
-                .addHeader("Content-Type", "text/plain")
-                .setUploadDataProvider(
-                        UploadDataProviders.create(body.getBytes(StandardCharsets.UTF_8)),
-                        mCallback.getExecutor())
-                .build()
-                .start();
-        mCallback.expectCallback(ResponseStep.ON_SUCCEEDED);
-
-        assertOKStatusCode(mCallback.mResponseInfo);
-        assertThat(mCallback.mResponseAsString).isEqualTo(body);
-    }
-
-    @Test
     public void testUrlRequest_customHeaders() throws Exception {
         UrlRequest.Builder builder = createUrlRequestBuilder(mTestServer.getEchoHeadersUrl());
 
@@ -390,6 +280,36 @@ public class UrlRequestTest {
     }
 
     @Test
+    public void testUrlRequest_testPriorityWhenReusingBuilder() throws Exception {
+        UrlRequest.Builder builder = createUrlRequestBuilder(mTestServer.getSuccessUrl());
+        int priority1 = UrlRequest.REQUEST_PRIORITY_LOW;
+        int priority2 = UrlRequest.REQUEST_PRIORITY_LOWEST;
+
+        builder.setPriority(priority1);
+        UrlRequest request1 = builder.build();
+        builder.setPriority(priority2);
+        UrlRequest request2 = builder.build();
+        assertThat(request1.getPriority()).isEqualTo(priority1);
+        assertThat(request2.getPriority()).isEqualTo(priority2);
+    }
+
+    @Test
+    public void testUrlRequest_testHeadersWhenReusingBuilder() throws Exception {
+        UrlRequest.Builder builder = createUrlRequestBuilder(mTestServer.getSuccessUrl());
+
+        builder.addHeader("1", "1");
+        UrlRequest request1 = builder.build();
+        builder.addHeader("2", "2");
+        UrlRequest request2 = builder.build();
+        assertThat(request1.getHeaders().getAsList())
+                .containsExactly(new AbstractMap.SimpleImmutableEntry<>("1", "1"));
+        assertThat(request2.getHeaders().getAsList())
+                .containsExactly(
+                        new AbstractMap.SimpleImmutableEntry<>("1", "1"),
+                        new AbstractMap.SimpleImmutableEntry<>("2", "2"));
+    }
+
+    @Test
     public void testUrlRequest_getHeaders_asMap() throws Exception {
         UrlRequest.Builder builder = createUrlRequestBuilder(mTestServer.getSuccessUrl());
         final Map<String, List<String>> expectedHeaders = Map.of(
@@ -416,9 +336,29 @@ public class UrlRequestTest {
     }
 
     @Test
+    public void testUrlRequest_isCacheEnabled() throws Exception {
+        UrlRequest.Builder builder = createUrlRequestBuilder(mTestServer.getSuccessUrl());
+        final boolean isCacheDisabled = false;
+
+        builder.setCacheDisabled(isCacheDisabled);
+        UrlRequest request = builder.build();
+        assertThat(request.isCacheDisabled()).isEqualTo(isCacheDisabled);
+    }
+
+    @Test
     public void testUrlRequest_isDirectExecutorAllowed() throws Exception {
         UrlRequest.Builder builder = createUrlRequestBuilder(mTestServer.getSuccessUrl());
         final boolean isDirectExecutorAllowed = true;
+
+        builder.setDirectExecutorAllowed(isDirectExecutorAllowed);
+        UrlRequest request = builder.build();
+        assertThat(request.isDirectExecutorAllowed()).isEqualTo(isDirectExecutorAllowed);
+    }
+
+    @Test
+    public void testUrlRequest_isDirectExecutorDisallowed() throws Exception {
+        UrlRequest.Builder builder = createUrlRequestBuilder(mTestServer.getSuccessUrl());
+        final boolean isDirectExecutorAllowed = false;
 
         builder.setDirectExecutorAllowed(isDirectExecutorAllowed);
         UrlRequest request = builder.build();
@@ -433,6 +373,42 @@ public class UrlRequestTest {
         builder.setPriority(priority);
         UrlRequest request = builder.build();
         assertThat(request.getPriority()).isEqualTo(priority);
+    }
+
+    @Test
+    public void testUrlRequest_defaultPriorityIsMedium() throws Exception {
+        UrlRequest request = createUrlRequestBuilder(mTestServer.getSuccessUrl()).build();
+        assertThat(request.getPriority()).isEqualTo(UrlRequest.REQUEST_PRIORITY_MEDIUM);
+    }
+
+    @Test
+    public void testUrlRequest_defaultHttpMethodIsGET() throws Exception {
+        UrlRequest request = createUrlRequestBuilder(mTestServer.getSuccessUrl()).build();
+        assertThat(request.getHttpMethod()).isEqualTo("GET");
+    }
+
+    @Test
+    public void testUrlRequest_settingDataProviderShouldChangeDefaultHttpMethodToPost()
+            throws Exception {
+        UrlRequest request =
+                createUrlRequestBuilder(mTestServer.getSuccessUrl())
+                        .setUploadDataProvider(
+                                UploadDataProviders.create(""), mCallback.getExecutor())
+                        .build();
+        assertThat(request.getHttpMethod()).isEqualTo("POST");
+    }
+
+    @Test
+    public void testUrlRequest_settingDataProviderShouldNotChangeSetHttpMethod() throws Exception {
+        UrlRequest request =
+                createUrlRequestBuilder(mTestServer.getSuccessUrl())
+                        // The setHttpMethod must come before setUploadDataProvider to
+                        // ensure that we don't override the value set.
+                        .setHttpMethod("PUT")
+                        .setUploadDataProvider(
+                                UploadDataProviders.create(""), mCallback.getExecutor())
+                        .build();
+        assertThat(request.getHttpMethod()).isEqualTo("PUT");
     }
 
     @Test

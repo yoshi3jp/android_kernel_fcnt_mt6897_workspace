@@ -45,24 +45,15 @@ license {
     ],
 }
 
-soong_config_bool_variable {
-    name: "use_var_font",
-}
-
-soong_config_module_type {
-    name: "prebuilt_noto_sans_cjk",
-    module_type: "prebuilt_font",
-    config_namespace: "noto_sans_cjk_config",
-    bool_variables: ["use_var_font"],
-    properties: [ "src" ],
-}
-
-prebuilt_noto_sans_cjk {
+prebuilt_font {
     name: "NotoSansCJK-Regular.ttc",
-    src: "NotoSansCJK-Regular.ttc",
-    soong_config_variables: {
-      use_var_font: {
-        src: "NotoSansCJK-wght-400-900.otf.ttc",
-      },
-    },
+    src: "NotoSansCJK-wght-400-900.otf.ttc",
+}
+
+filegroup {
+    name: "NotoSansCJK",
+    required: [
+        "NotoSansCJK-Regular.ttc",
+    ],
+    srcs: ["font_config.json"],
 }

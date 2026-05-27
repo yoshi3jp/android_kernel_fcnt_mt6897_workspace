@@ -3,8 +3,8 @@
 // Generated using tools/cldr/cldr-to-icu/build-icu-data.xml
 kxv{
     Keys{
-        calendar{"kelenḍr"}
-        cf{"ṭakã pormat"}
+        calendar{"kelenḍr"}
+        cf{"ṭakã pormat"}
         colAlternate{"cin bagakiili mnhiaari"}
         colBackwards{"ulṭa baga vesili"}
         colCaseFirst{"kaja kase/mila kase lẽ"}
@@ -13,10 +13,10 @@ kxv{
         colNumeric{"nmbrti baga"}
         colStrength{"bagati bḍayu"}
         collation{"mila krm"}
-        currency{"ṭakã"}
-        hc{"veḍiti gila (12 vrses 24)"}
-        lb{"daḍi ḍikihin aaḍa"}
-        ms{"laṭini leka"}
+        currency{"ṭakã"}
+        hc{"veḍiti gila (12 vrses 24)"}
+        lb{"daḍi ḍikihin aaḍa"}
+        ms{"laṭini leka"}
         numbers{"sṅkya"}
         timezone{"veḍa muṭha"}
         va{"basati rup"}
@@ -33,16 +33,16 @@ kxv{
         bg{"bulgeriati"}
         bn{"bangali"}
         bo{"tibetī"}
-        brx{"boḍo"}
+        brx{"boḍo"}
         bs{"bajniati"}
-        ca{"keṭelan"}
+        ca{"keṭelan"}
         chr{"cerokī"}
         cs{"cek"}
         da{"denis"}
         de{"jerman"}
         de_AT{"ausṭriati jerman"}
         de_CH{"svis high jerman"}
-        doi{"ḍogri"}
+        doi{"ḍogri"}
         el{"grīk"}
         en{"ingrajī"}
         en_AU{"ausṭreliati ingarjī"}
@@ -53,31 +53,31 @@ kxv{
         es_419{"laṭin americati spenis"}
         es_ES{"yuropīyati spenis"}
         es_MX{"meksikoti spenis"}
-        et{"esṭoniyati"}
+        et{"esṭoniyati"}
         eu{"bask"}
         fa{"persiati"}
-        fa_AF{"ḍari"}
+        fa_AF{"ḍari"}
         fi{"pinnis"}
         fil{"pilipino"}
         fr{"prenc"}
         fr_CA{"kanaḍati prenc"}
         fr_CH{"svis prenc"}
         gl{"galesiati"}
-        gu{"gujraṭī"}
+        gu{"gujraṭī"}
         he{"hibru"}
         hi{"hindi"}
         hi_Latn{"hindi"}
         hr{"kroesiati"}
         hu{"hngeriyati"}
         hy{"aarmeniati"}
-        id{"inḍonesiyati"}
-        is{"aislanḍik"}
-        it{"iṭaliti"}
+        id{"inḍonesiyati"}
+        is{"aislanḍik"}
+        it{"iṭaliti"}
         ja{"japanij"}
         ka{"jorjiati"}
         kk{"kjaak"}
         km{"kmer"}
-        kn{"knnaḍa"}
+        kn{"knnaḍa"}
         ko{"koriati"}
         kok{"konkanī"}
         ks{"kasmīrī"}
@@ -98,14 +98,14 @@ kxv{
         ne{"nepaḷī"}
         nl{"ḍc"}
         nl_BE{"vlaams"}
-        or{"oḍiaa"}
+        or{"oḍiaa"}
         pa{"pnjabī"}
         pl{"polis"}
         pt{"portugīj"}
         pt_BR{"brajilian portugīj"}
         pt_PT{"yuropīyati portugīj"}
         ro{"romaniyati"}
-        ro_MD{"molḍaviati"}
+        ro_MD{"molḍaviati"}
         ru{"rusiyati"}
         sa{"sanskrit"}
         sat{"santalī"}
@@ -115,10 +115,10 @@ kxv{
         sl{"sloveniyati"}
         sq{"albaniyati"}
         sr{"sarbiyati"}
-        sv{"sviḍis"}
+        sv{"sviḍis"}
         sw{"svahili"}
         sw_CD{"kongo svahili"}
-        ta{"tamiḷ"}
+        ta{"tamiḷ"}
         te{"telugu"}
         th{"tae"}
         tl{"ṭagalog"}
@@ -127,7 +127,7 @@ kxv{
         ur{"urdu"}
         uz{"ujbek"}
         vi{"vietnaamti"}
-        xnr{"Kangri"}
+        xnr{"kangri"}
         zh{"cainati"}
         zh_Hans{"sahaj cainati"}
         zh_Hant{"hirudlu cainati"}
@@ -135,7 +135,7 @@ kxv{
     }
     Languages%long{
         zh_Hans{"sahaj manḍarin cainati"}
-        zh_Hant{"hirudlu manḍarin cainati"}
+        zh_Hant{"hirudlu manḍarin cainati"}
     }
     Languages%menu{
         zh{"cainati, manḍarin"}
@@ -152,17 +152,17 @@ kxv{
         Cher{"cerokī"}
         Cyrl{"sirilik"}
         Deva{"devnagrī"}
-        Gujr{"gujraṭī"}
+        Gujr{"gujraṭī"}
         Guru{"gurmukī"}
         Hans{"sahaj"}
         Hant{"hirudlu"}
         Inds{"sindhu"}
-        Knda{"knnaḍa"}
-        Latn{"laṭin"}
+        Knda{"knnaḍa"}
+        Latn{"laṭin"}
         Mlym{"malayalam"}
-        Orya{"oḍiaa"}
+        Orya{"oḍiaa"}
         Saur{"saurastra"}
-        Taml{"tamiḷ"}
+        Taml{"tamiḷ"}
         Telu{"telugu"}
         Zxxx{"raciaahalee"}
         Zzzz{"puṇāātiakr"}
@@ -173,27 +173,27 @@ kxv{
     }
     Types{
         calendar{
-            gregorian{"gregoriyan kelenḍr"}
-            indian{"barat jatiya kelenḍr"}
+            gregorian{"gregoriyan kelenḍr"}
+            indian{"barat jatiya kelenḍr"}
         }
         cf{
-            standard{"mānānka takã"}
+            standard{"mānānka takã"}
         }
         collation{
-            ducet{"ḍepalt yunikoḍ baga lẽ"}
-            phonebook{"pnbhi baga lẽ"}
+            ducet{"ḍepalt yunikoḍ baga lẽ"}
+            phonebook{"pnbhi baga lẽ"}
             search{"samani udesya parin"}
-            standard{"mānānka baga lẽ"}
+            standard{"mānānka baga lẽ"}
         }
         hc{
-            h11{"12 gṇṭati pddti (0 - 11)"}
-            h12{"12 gṇṭati pddti (1-12)"}
-            h23{"24 gṇṭati pddti (0 - 23)"}
-            h24{"24 gṇṭati pddti (1 - 24)"}
+            h11{"12 gṇṭati pddti (0 - 11)"}
+            h12{"12 gṇṭati pddti (1–12)"}
+            h23{"24 gṇṭati pddti (0 - 23)"}
+            h24{"24 gṇṭati pddti (1 - 24)"}
         }
         ms{
-            metric{"meṭrik pddti"}
-            uksystem{"samrajyti aaṭini map pddti"}
+            metric{"meṭrik pddti"}
+            uksystem{"samrajyti aaṭini map pddti"}
             ussystem{"aamerikati map pddti"}
         }
         numbers{
@@ -201,16 +201,16 @@ kxv{
             arabext{"nkiaati arabic - bartiya nmbr"}
             beng{"bngalī nmbr"}
             deva{"devnagrī nmbr"}
-            gujr{"gujraṭī nmbr"}
+            gujr{"gujraṭī nmbr"}
             guru{"gurumukī nmbr"}
-            knda{"knnaḍ nmbr"}
-            latn{"veḍa kuṇpu nmbr"}
+            knda{"knnaḍ nmbr"}
+            latn{"veḍa kuṇpu nmbr"}
             mlym{"malayalam nmbr"}
-            orya{"oḍiya nmbr"}
+            orya{"oḍiya nmbr"}
             roman{"roman nmbr"}
             romanlow{"roman mila kase nmbr"}
-            taml{"hirudulu tamiḷ nmbr"}
-            tamldec{"tamiḷ nmbr"}
+            taml{"hirudulu tamiḷ nmbr"}
+            tamldec{"tamiḷ nmbr"}
             telu{"telugū nmbr"}
         }
     }

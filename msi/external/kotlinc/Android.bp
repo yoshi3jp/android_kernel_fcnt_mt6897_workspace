@@ -16,11 +16,26 @@ package {
     ],
 }
 
+java_defaults {
+    name: "kotlin_stdlib_defaults",
+    host_supported: true,
+    sdk_version: "core_current",
+    apex_available: [
+        "//apex_available:anyapex",
+        "//apex_available:platform",
+    ],
+}
+
 java_import {
     name: "kotlin-annotations",
-    host_supported: true,
+    defaults: ["kotlin_stdlib_defaults"],
     jars: ["lib/annotations-13.0.jar"],
-    sdk_version: "core_current",
+}
+
+
+kotlin_plugin {
+    name: "kotlin-compose-compiler-plugin",
+    static_libs: ["kotlin-compose-compiler-hosted"],
 }
 
 // exclude_dirs is used to remove META-INF resources for java multi-release
@@ -28,55 +43,42 @@ java_import {
 
 java_import {
     name: "kotlin-reflect",
-    host_supported: true,
+    defaults: ["kotlin_stdlib_defaults"],
     jars: ["lib/kotlin-reflect.jar"],
-    sdk_version: "core_current",
     exclude_dirs: ["META-INF/versions"],
 }
 
 java_import {
     name: "kotlin-stdlib",
-    host_supported: true,
+    defaults: ["kotlin_stdlib_defaults"],
     jars: ["lib/kotlin-stdlib.jar"],
-    sdk_version: "core_current",
     exclude_dirs: ["META-INF/versions"],
-    apex_available: [
-        "//apex_available:platform",
-        "//apex_available:anyapex",
-    ],
 }
 
 java_import {
     name: "kotlin-stdlib-jdk7",
-    host_supported: true,
+    defaults: ["kotlin_stdlib_defaults"],
     jars: ["lib/kotlin-stdlib-jdk7.jar"],
-    sdk_version: "core_current",
     exclude_dirs: ["META-INF/versions"],
 }
 
 java_import {
     name: "kotlin-stdlib-jdk8",
-    host_supported: true,
+    defaults: ["kotlin_stdlib_defaults"],
     jars: [
         "lib/kotlin-stdlib-jdk8.jar",
         "lib/kotlin-stdlib-jdk7.jar",
     ],
-    sdk_version: "core_current",
     exclude_dirs: ["META-INF/versions"],
-    apex_available: [
-        "//apex_available:platform",
-        "//apex_available:anyapex",
-    ],
 }
 
 java_import {
     name: "kotlin-test",
-    host_supported: true,
+    defaults: ["kotlin_stdlib_defaults"],
     jars: [
         "lib/kotlin-test.jar",
         "lib/kotlin-test-junit.jar",
     ],
-    sdk_version: "core_current",
     exclude_dirs: ["META-INF/versions"],
 }
 
@@ -86,6 +88,37 @@ java_import {
     jars: ["lib/parcelize-runtime.jar"],
     sdk_version: "core_current",
     exclude_dirs: ["META-INF/versions"],
+    apex_available: [
+        "//apex_available:platform",
+        // AdServices is using androidx.datastore_datastore-core which requires the dependency
+        "com.android.adservices",
+        "com.android.extservices",
+        "com.android.ondevicepersonalization",
+    ],
+}
+
+java_import_host {
+    name: "kotlin-serialize-compiler-plugin-lib",
+    jars: ["lib/kotlin-serialization-compiler-plugin.jar"],
+    sdk_version: "core_current",
+    exclude_dirs: ["META-INF/versions"],
+}
+
+kotlin_plugin {
+    name: "kotlin-serialize-compiler-plugin",
+    static_libs: ["kotlin-serialize-compiler-plugin-lib"],
+}
+
+java_import_host {
+    name: "kotlin-parcelize-compiler-plugin-lib",
+    jars: ["lib/parcelize-compiler.jar"],
+    sdk_version: "core_current",
+    exclude_dirs: ["META-INF/versions"],
+}
+
+kotlin_plugin {
+    name: "kotlin-parcelize-compiler-plugin",
+    static_libs: ["kotlin-parcelize-compiler-plugin-lib"],
 }
 
 // See: http://go/android-license-faq

@@ -234,7 +234,6 @@ fi{
         gmh{"keskiyläsaksa"}
         gn{"guarani"}
         goh{"muinaisyläsaksa"}
-        gom{"goankonkani"}
         gon{"gondi"}
         gor{"gorontalo"}
         got{"gootti"}
@@ -345,7 +344,7 @@ fi{
         kv{"komi"}
         kw{"korni"}
         kwk{"kwakʼwala"}
-        kxv{"Kuvi"}
+        kxv{"kuvi"}
         ky{"kirgiisi"}
         la{"latina"}
         lad{"ladino"}
@@ -361,6 +360,7 @@ fi{
         lil{"lillooet"}
         liv{"liivi"}
         lkt{"lakota"}
+        lld{"ladin"}
         lmo{"lombardi"}
         ln{"lingala"}
         lo{"lao"}
@@ -375,7 +375,6 @@ fi{
         lua{"luluanluba"}
         lui{"luiseño"}
         lun{"lunda"}
-        luo{"luo"}
         lus{"lusai"}
         luy{"luhya"}
         lv{"latvia"}
@@ -637,7 +636,6 @@ fi{
         und{"tuntematon kieli"}
         ur{"urdu"}
         uz{"uzbekki"}
-        vai{"vai"}
         ve{"venda"}
         vec{"venetsia"}
         vep{"vepsä"}
@@ -660,7 +658,7 @@ fi{
         xal{"kalmukki"}
         xh{"xhosa"}
         xmf{"mingreli"}
-        xnr{"Kangri"}
+        xnr{"kangri"}
         xog{"soga"}
         yao{"jao"}
         yap{"japi"}

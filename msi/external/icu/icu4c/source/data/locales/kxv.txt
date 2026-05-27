@@ -208,6 +208,11 @@ kxv{
                 "GyMd",
             }
             availableFormats{
+                Bh{"B h"}
+                Bhm{"B h:mm"}
+                Bhms{"B h:mm:ss"}
+                EBhm{"E B h:mm"}
+                EBhms{"E B h:mm:ss"}
                 GyMMMEd{"G E, d MMM y"}
                 GyMMMd{"G d MMM y"}
                 GyMd{"GGGGG d/M/y"}
@@ -227,6 +232,15 @@ kxv{
                 yyyyQQQQ{"QQQQ G y"}
             }
             intervalFormats{
+                Bh{
+                    B{"B h – B h"}
+                    h{"B h–h"}
+                }
+                Bhm{
+                    B{"B h:mm – B h:mm"}
+                    h{"B h:mm–h:mm"}
+                    m{"B h:mm–h:mm"}
+                }
                 M{
                     M{"M–M"}
                 }
@@ -328,7 +342,7 @@ kxv{
             }
             availableFormats{
                 Bh{"B h"}
-                Bhm{">B h:mm"}
+                Bhm{"B h:mm"}
                 Bhms{"B h:mm:ss"}
                 EBhm{"E B h:mm"}
                 EBhms{"E B h:mm:ss"}
@@ -342,6 +356,9 @@ kxv{
                 GyMd{"GGGGG d/M/y"}
                 MEd{"E, d/M"}
                 MMMEd{"E, d MMM"}
+                MMMMW{
+                    other{"MMMM 'tã' 'vara' W"}
+                }
                 MMMMd{"d MMMM"}
                 MMMd{"d MMM"}
                 Md{"d/M"}
@@ -354,6 +371,9 @@ kxv{
                 yMd{"d/M/y"}
                 yQQQ{"QQQ y"}
                 yQQQQ{"QQQQ y"}
+                yw{
+                    other{"Y 'tã' 'vara' w"}
+                }
             }
             dayNames{
                 format{
@@ -581,14 +601,6 @@ kxv{
                         "4th kuarṭr",
                     }
                 }
-                stand-alone{
-                    abbreviated{
-                        "Q1",
-                        "Q2",
-                        "Q3",
-                        "Q4",
-                    }
-                }
             }
         }
     }
@@ -600,9 +612,6 @@ kxv{
                 "0"{"inju"}
                 "1"{"vie"}
             }
-        }
-        day-short{
-            dn{"dina"}
         }
         dayperiod{
             dn{"am/pm"}
@@ -667,10 +676,6 @@ kxv{
         standard{
             2{"{0} aḍe {1}"}
             end{"{0}, aḍe {1}"}
-        }
-        unit{
-            2{"{0}, {1}"}
-            end{"{0}, {1}"}
         }
         unit-narrow{
             2{"{0} {1}"}

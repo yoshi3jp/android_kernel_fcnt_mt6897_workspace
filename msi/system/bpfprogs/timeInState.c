@@ -14,13 +14,15 @@
  *
  */
 
-#ifdef MOCK_BPF
-#include <test/mock_bpf_helpers.h>
-#else
-#include <bpf_helpers.h>
-#endif
-
+#include <android_bpf_defs.h>
 #include <bpf_timeinstate.h>
+#include <errno.h>
+
+#ifdef ENABLE_LIBBPF
+#include <linux/bpf.h>
+#include <private/android_filesystem_config.h>
+#include <stdbool.h>
+#endif  // ENABLE_LIBBPF
 
 DEFINE_BPF_MAP_GRW(total_time_in_state_map, PERCPU_ARRAY, uint32_t, uint64_t, MAX_FREQS_FOR_TOTAL,
                    AID_SYSTEM)
@@ -99,7 +101,8 @@ static inline __always_inline void update_uid(uint32_t uid, uint64_t delta, uint
     return;
 }
 
-DEFINE_BPF_PROG("tracepoint/sched/sched_switch", AID_ROOT, AID_SYSTEM, tp_sched_switch)
+DEFINE_BPF_PROG("tracepoint/sched/sched_switch", AID_ROOT, AID_SYSTEM,
+                tracepoint_sched_sched_switch)
 (struct switch_args* args) {
     const int ALLOW = 1;  // return 1 to avoid blocking simpleperf from receiving events.
     uint32_t zero = 0;
@@ -155,7 +158,16 @@ DEFINE_BPF_PROG("tracepoint/sched/sched_switch", AID_ROOT, AID_SYSTEM, tp_sched_
     // freq_to_idx_map uses 1 as its minimum index so that *freq_idxp == 0 only when uninitialized
     uint8_t freq_idx = *freq_idxp - 1;
 
-    uint32_t uid = bpf_get_current_uid_gid();
+    // The bpf_get_current_uid_gid() helper function returns a u64 value, with the lower 32 bits
+    // containing the UID and the upper 32 bits containing the GID. Additionally, in rare cases,
+    // (usually something is very wrong with the kernel) the helper can return -EINVAL, in which
+    // case we should just return early.
+    unsigned long long uid_gid = bpf_get_current_uid_gid();
+    if (uid_gid == (unsigned long long)(-EINVAL)) return ALLOW;
+
+    // Mask out the uid part of the uid_gid value returned from the kernel.
+    uint32_t uid = uid_gid & 0xFFFFFFFF;
+
     uint64_t delta = time - old_last;
 
     // For UIDs in the SDK sandbox range, we account per-UID times twice, both to the corresponding
@@ -224,7 +236,8 @@ struct cpufreq_args {
     unsigned int cpu_id;
 };
 
-DEFINE_BPF_PROG("tracepoint/power/cpu_frequency", AID_ROOT, AID_SYSTEM, tp_cpufreq)
+DEFINE_BPF_PROG("tracepoint/power/cpu_frequency", AID_ROOT, AID_SYSTEM,
+                tracepoint_power_cpu_frequency)
 (struct cpufreq_args* args) {
     const int ALLOW = 1;  // return 1 to avoid blocking simpleperf from receiving events.
     uint32_t cpu = args->cpu_id;
@@ -249,7 +262,8 @@ struct sched_process_free_args {
     int prio;
 };
 
-DEFINE_BPF_PROG("tracepoint/sched/sched_process_free", AID_ROOT, AID_SYSTEM, tp_sched_process_free)
+DEFINE_BPF_PROG("tracepoint/sched/sched_process_free", AID_ROOT, AID_SYSTEM,
+                tracepoint_sched_sched_process_free)
 (struct sched_process_free_args* args) {
     const int ALLOW = 1;
 

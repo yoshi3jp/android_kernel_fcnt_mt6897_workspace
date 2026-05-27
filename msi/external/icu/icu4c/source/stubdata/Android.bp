@@ -49,18 +49,17 @@ prebuilt_root_host {
     },
 }
 
-// Module definition producing ICU .dat prebuilt files in
-// /system/etc/icu for standalone ART testing purposes. This is a
-// temporary change needed until the ART Buildbot and Golem both fully
-// support the ART APEX (see b/121117762). This module should never
-// be shipped by default (i.e. should never be part of
-// `PRODUCT_PACKAGE`.)
-//
-// TODO(b/121117762): Remove this module definition when the ART
-// Buildbot and Golem have full support for the ART APEX.
-prebuilt_etc {
-    name: "icu-data-art-test-i18n",
-    src: dat_file,
-    filename_from_src: true,
-    relative_install_path: "i18n_module/etc/icu",
+java_library {
+    name: "icu-data_host_robolectric",
+    host_supported: true,
+    device_supported: false,
+    java_resources: [
+        dat_file,
+    ],
+    // Robolectric expects the .dat file to be in a specific location.
+    // This jarjar rule renames the .dat file to the expected name.
+    jarjar_rules: "robo-jarjar-rules.txt",
+    visibility: [
+        "//external/robolectric",
+    ],
 }

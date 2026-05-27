@@ -11,21 +11,17 @@ lld{
             "AED",
             "Dirham di Emirac Arabics Unis",
         }
-        AFA{
-            "AFA",
-            "Afghani dl Afghanistan (1927–2002)",
-        }
         AFN{
             "AFN",
             "Afghani dl Afghanistan",
         }
         ALL{
             "ALL",
-            "Lek dl'Albania",
+            "Lek dl’Albania",
         }
         AMD{
             "AMD",
-            "Dram dl'Armenia",
+            "Dram dl’Armenia",
         }
         ANG{
             "ANG",
@@ -57,7 +53,7 @@ lld{
         }
         ARS{
             "ARS",
-            "Peso dl'Argentina",
+            "Peso dl’Argentina",
         }
         ATS{
             "ATS",
@@ -65,11 +61,11 @@ lld{
         }
         AUD{
             "A$",
-            "Dolar dl'Australia",
+            "Dolar dl’Australia",
         }
         AWG{
             "AWG",
-            "Florin d'Aruba",
+            "Florin d’Aruba",
         }
         AZM{
             "AZM",
@@ -125,7 +121,7 @@ lld{
         }
         BMD{
             "BMD",
-            "Dolar dles Bermuda",
+            "Bermudan Dollar",
         }
         BND{
             "BND",
@@ -235,10 +231,6 @@ lld{
             "CRC",
             "Colón dl Costa Rica",
         }
-        CSK{
-            "CSK",
-            "Corona dla Cecoslovachia",
-        }
         CUC{
             "CUC",
             "Peso convertibl de Cuba",
@@ -251,21 +243,9 @@ lld{
             "CVE",
             "Escudo de Capo Verde",
         }
-        CYP{
-            "CYP",
-            "Sterlina de Ziper",
-        }
         CZK{
             "CZK",
             "Corona dla Cechia",
-        }
-        DDM{
-            "DDM",
-            "March dla DDR",
-        }
-        DEM{
-            "DEM",
-            "March todësch",
         }
         DJF{
             "DJF",
@@ -281,7 +261,7 @@ lld{
         }
         DZD{
             "DZD",
-            "Dinar dl'Algeria",
+            "Dinar dl’Algeria",
         }
         ECS{
             "ECS",
@@ -301,7 +281,7 @@ lld{
         }
         ERN{
             "ERN",
-            "Nakfa dl'Eritrea",
+            "Nakfa dl’Eritrea",
         }
         ESP{
             "ESP",
@@ -309,7 +289,7 @@ lld{
         }
         ETB{
             "ETB",
-            "Birr dl'Etiopia",
+            "Birr dl’Etiopia",
         }
         EUR{
             "€",
@@ -413,7 +393,7 @@ lld{
         }
         HUF{
             "HUF",
-            "Forint dl'Ungaria",
+            "Forint dl’Ungaria",
         }
         IDR{
             "IDR",
@@ -429,11 +409,11 @@ lld{
         }
         ILS{
             "₪",
-            "Shekel Nü d'Israel",
+            "Shekel Nü d’Israel",
         }
         INR{
             "₹",
-            "Rupia dl'India",
+            "Rupia dl’India",
         }
         IQD{
             "IQD",
@@ -445,7 +425,7 @@ lld{
         }
         ISK{
             "ISK",
-            "Corona dl'Islanda",
+            "Corona dl’Islanda",
         }
         ITL{
             "ITL",
@@ -745,7 +725,7 @@ lld{
         }
         SAR{
             "SAR",
-            "Rial dl'Arabia Saudita",
+            "Rial dl’Arabia Saudita",
         }
         SBD{
             "SBD",
@@ -782,6 +762,10 @@ lld{
         SKK{
             "SKK",
             "Corona dla Slovachia",
+        }
+        SLE{
+            "SLE",
+            "Leone dla Sierra Leone",
         }
         SLL{
             "SLL",
@@ -881,7 +865,7 @@ lld{
         }
         UAH{
             "UAH",
-            "Grivnia dl'Ucraina",
+            "Grivnia dl’Ucraina",
         }
         UAK{
             "UAK",
@@ -893,7 +877,7 @@ lld{
         }
         UGX{
             "UGX",
-            "Shilling dl'Uganda",
+            "Shilling dl’Uganda",
         }
         USD{
             "US$",
@@ -929,7 +913,7 @@ lld{
         }
         VES{
             "VES",
-            "bolívar dl Venezuela (2008–2018)",
+            "bolívar dl Venezuela",
         }
         VND{
             "₫",
@@ -945,7 +929,7 @@ lld{
         }
         XAF{
             "FCFA",
-            "Franch CFA dl'Africa zentrala",
+            "Franch CFA dl’Africa zentrala",
         }
         XAG{
             "XAG",
@@ -989,7 +973,7 @@ lld{
         }
         XOF{
             "F CFA",
-            "Franch CFA dl'Africa ozidentala",
+            "Franch CFA dl’Africa ozidentala",
         }
         XPD{
             "XPD",
@@ -1062,12 +1046,12 @@ lld{
             other{"Afghanis dl Afghanistan"}
         }
         ALL{
-            one{"lek dl'Albania"}
-            other{"lekë dl'Albania"}
+            one{"lek dl’Albania"}
+            other{"lekë dl’Albania"}
         }
         AMD{
-            one{"dram dl'Armenia"}
-            other{"drams dl'Armenia"}
+            one{"dram dl’Armenia"}
+            other{"drams dl’Armenia"}
         }
         ANG{
             one{"rainesc dles Antiles neerlandejes"}
@@ -1078,16 +1062,16 @@ lld{
             other{"kwanzas dl Angola"}
         }
         ARS{
-            one{"peso dl'Argentina"}
-            other{"pesos dl'Argentina"}
+            one{"peso dl’Argentina"}
+            other{"pesos dl’Argentina"}
         }
         AUD{
-            one{"dolar dl'Australia"}
-            other{"dolars dl'Australia"}
+            one{"dolar dl’Australia"}
+            other{"dolars dl’Australia"}
         }
         AWG{
-            one{"florin d'Aruba"}
-            other{"florins d'Aruba"}
+            one{"florin d’Aruba"}
+            other{"florins d’Aruba"}
         }
         AZN{
             one{"manat dl Azerbaijan"}
@@ -1222,20 +1206,20 @@ lld{
             other{"pesos dla Republica Dominicana"}
         }
         DZD{
-            one{"dinar dl'Algeria"}
-            other{"dinars dl'Algeria"}
+            one{"dinar dl’Algeria"}
+            other{"dinars dl’Algeria"}
         }
         EGP{
             one{"sterlina dl Egit"}
             other{"sterlines dl Egit"}
         }
         ERN{
-            one{"nakfa dl'Eritrea"}
-            other{"nakfas dl'Eritrea"}
+            one{"nakfa dl’Eritrea"}
+            other{"nakfas dl’Eritrea"}
         }
         ETB{
-            one{"birr dl'Etiopia"}
-            other{"birrs dl'Etiopia"}
+            one{"birr dl’Etiopia"}
+            other{"birrs dl’Etiopia"}
         }
         EUR{
             one{"euro"}
@@ -1298,20 +1282,20 @@ lld{
             other{"gourdes de Haiti"}
         }
         HUF{
-            one{"forint dl'Ungaria"}
-            other{"forints dl'Ungaria"}
+            one{"forint dl’Ungaria"}
+            other{"forints dl’Ungaria"}
         }
         IDR{
             one{"rupia dla Indonesia"}
             other{"rupies dla Indonesia"}
         }
         ILS{
-            one{"shekel nü d'Israel"}
-            other{"shekli nüs d'Israel"}
+            one{"shekel nü d’Israel"}
+            other{"shekli nüs d’Israel"}
         }
         INR{
-            one{"rupia dl'India"}
-            other{"rupies dl'India"}
+            one{"rupia dl’India"}
+            other{"rupies dl’India"}
         }
         IQD{
             one{"dinar dl Irak"}
@@ -1322,8 +1306,8 @@ lld{
             other{"riai dl Iran"}
         }
         ISK{
-            one{"corona dl'Islanda"}
-            other{"corones dl'Islanda"}
+            one{"corona dl’Islanda"}
+            other{"corones dl’Islanda"}
         }
         JMD{
             one{"dolar dla Giamaica"}
@@ -1550,8 +1534,8 @@ lld{
             other{"francs dla Ruanda"}
         }
         SAR{
-            one{"rial dl'Arabia Saudita"}
-            other{"riai dl'Arabia Saudita"}
+            one{"rial dl’Arabia Saudita"}
+            other{"riai dl’Arabia Saudita"}
         }
         SBD{
             one{"dolar dles Isoles Salomon"}
@@ -1576,6 +1560,10 @@ lld{
         SHP{
             one{"sterlina de St. Helena"}
             other{"sterlines de St. Helena"}
+        }
+        SLE{
+            one{"leone dla Sierra Leone"}
+            other{"leones dla Sierra Leone"}
         }
         SLL{
             one{"leone dla Sierra Leone (1964–2022)"}
@@ -1603,7 +1591,7 @@ lld{
         }
         SYP{
             one{"lira dla Siria"}
-            other{"lires dla Siria"}
+            other{"lira dla Siria"}
         }
         SZL{
             one{"lilangeni dl Eswatini"}
@@ -1650,12 +1638,12 @@ lld{
             other{"shillings dla Tanzania"}
         }
         UAH{
-            one{"grivnia dl'Ucraina"}
-            other{"grivnias dl'Ucraina"}
+            one{"grivnia dl’Ucraina"}
+            other{"grivnias dl’Ucraina"}
         }
         UGX{
-            one{"shilling dl'Uganda"}
-            other{"shillings dl'Uganda"}
+            one{"shilling dl’Uganda"}
+            other{"shillings dl’Uganda"}
         }
         USD{
             one{"dolar di USA"}
@@ -1694,16 +1682,16 @@ lld{
             other{"tala de Samoa"}
         }
         XAF{
-            one{"franch CFA dl'Africa zentrala"}
-            other{"francs CFA dl'Africa zentrala"}
+            one{"franch CFA dl’Africa zentrala"}
+            other{"francs CFA dl’Africa zentrala"}
         }
         XCD{
             one{"dolar di Caraibi orientai"}
             other{"dolars di Caraibi orientai"}
         }
         XOF{
-            one{"franch CFA dl'Africa ozidentala"}
-            other{"francs CFA dl'Africa ozidentala"}
+            one{"franch CFA dl’Africa ozidentala"}
+            other{"francs CFA dl’Africa ozidentala"}
         }
         XPF{
             one{"franch CFP"}
@@ -1725,9 +1713,5 @@ lld{
             one{"kwacha dl Zambia"}
             other{"kwachas dl Zambia"}
         }
-    }
-    CurrencyUnitPatterns{
-        one{"{0} {1}"}
-        other{"{0} {1}"}
     }
 }

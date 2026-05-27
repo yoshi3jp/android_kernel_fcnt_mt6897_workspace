@@ -75,6 +75,7 @@ cc_defaults {
         "-DHAVE_LGETXATTR",
         "-D_FILE_OFFSET_BITS=64",
         "-DEROFS_MAX_BLOCK_SIZE=16384",
+        "-DHAVE_UTIMENSAT",
     ],
 }
 
@@ -102,6 +103,7 @@ cc_defaults {
                 "liblz4",
                 "libselinux",
             ],
+            stl: "none",
         },
         host: {
             static_libs: [
@@ -112,6 +114,7 @@ cc_defaults {
                 "liblz4",
                 "libselinux",
             ],
+            stl: "c++_static",
         },
     },
 }
@@ -126,6 +129,8 @@ cc_library {
     ],
     exclude_srcs: [
         "lib/compressor_libdeflate.c",
+        "lib/compressor_libzstd.c",
+        "lib/workqueue.c",
     ],
     export_include_dirs: ["include"],
 
@@ -160,27 +165,30 @@ cc_binary {
 
     defaults: ["mkfs-erofs_defaults"],
     host_supported: true,
-    recovery_available: true,
-}
-
-cc_binary_host {
-    name: "make_erofs",
-
-    defaults: ["mkfs-erofs_defaults"],
-    stl: "libc++_static"
 }
 
 cc_binary {
-    name: "dump.erofs",
+    name: "mkfs.erofs.recovery",
+    defaults: ["mkfs-erofs_defaults"],
+    recovery: true,
+    stem: "mkfs.erofs",
+}
+
+cc_defaults {
+    name: "dump.erofs_defaults",
     defaults: ["erofs-utils_defaults"],
-    host_supported: true,
-    recovery_available: true,
     srcs: [
         "dump/*.c",
     ],
     static_libs: [
         "liberofs",
     ],
+}
+
+cc_binary {
+    name: "dump.erofs",
+    defaults: ["dump.erofs_defaults"],
+    host_supported: true,
     target: {
         darwin: {
             enabled: false,
@@ -189,19 +197,37 @@ cc_binary {
 }
 
 cc_binary {
-    name: "fsck.erofs",
+    name: "dump.erofs.recovery",
+    defaults: ["dump.erofs_defaults"],
+    recovery: true,
+    stem: "dump.erofs",
+}
+
+cc_defaults {
+    name: "fsck.erofs_defaults",
     defaults: ["erofs-utils_defaults"],
-    host_supported: true,
-    recovery_available: true,
     srcs: [
         "fsck/*.c",
     ],
     static_libs: [
         "liberofs",
     ],
+}
+
+cc_binary {
+    name: "fsck.erofs",
+    defaults: ["fsck.erofs_defaults"],
+    host_supported: true,
     target: {
         darwin: {
             enabled: false,
         },
     },
+}
+
+cc_binary {
+    name: "fsck.erofs.recovery",
+    defaults: ["fsck.erofs_defaults"],
+    recovery: true,
+    stem: "fsck.erofs",
 }

@@ -2,32 +2,174 @@
 // License & terms of use: http://www.unicode.org/copyright.html
 // Generated using tools/cldr/cldr-to-icu/build-icu-data.xml
 lld{
-    AuxExemplarCharacters{"[ª à ă å ä ã ā æ ç è ē ĕ ğ ì ï ī ĭ k İ ı ñ º ò õ ø œ ō ŏ q ß ś ş ū ŭ ù w ÿ]"}
-    ExemplarCharacters{"[a á â b c ć d e é ê ë f g h i í î j l m n o ó ô ö p r s t u ú û ü v x y z]"}
+    AuxExemplarCharacters{"[ăåäãąā ĉčċç ð ěėē ğ ìïī ńňñ òŏőõō ŕř śŝş ß ùûůűū ýÿ źžż]"}
+    ExemplarCharacters{"[aáàâ b cć d eéèêë f g h iíî j k l m n oóôö p q r s t uúü v w x y z]"}
     ExemplarCharactersIndex{"[A B C D E F G H I J K L M N O P Q R S T U V W X Y Z]"}
-    ExemplarCharactersNumbers{"[- ‑ , . % ‰ + 0 1 2 3 4 5 6 7 8 9]"}
-    ExemplarCharactersPunctuation{"[- ‑ — , ; : ! ? . … ' ’ \u0022 “ ” « » ( ) [ ] { } @ /]"}
+    ExemplarCharactersNumbers{"[\\- ‑ . % ‰ + 0 1 2 3 4 5 6 7 8 9]"}
+    ExemplarCharactersPunctuation{"[\\- ‑ , ; \\: ! ? . '’ “”„ « » ( ) \\[ \\] \\{ \\} @ * / \\& # < >]"}
     NumberElements{
         latn{
             patterns{
                 accountingFormat{"#,##0.00 ¤"}
-                accountingFormat%noCurrency{"#,##0.00"}
                 currencyFormat{"#,##0.00 ¤"}
-                decimalFormat{"#,##0.###"}
-                percentFormat{"#,##0%"}
-                scientificFormat{"#E0"}
+            }
+            patternsLong{
+                decimalFormat{
+                    1000{
+                        one{"mile"}
+                        other{"0 mile"}
+                    }
+                    10000{
+                        one{"00 mile"}
+                        other{"00 mile"}
+                    }
+                    100000{
+                        one{"000 mile"}
+                        other{"000 mile"}
+                    }
+                    1000000{
+                        one{"0 miliun"}
+                        other{"0 miliuns"}
+                    }
+                    10000000{
+                        one{"00 miliuns"}
+                        other{"00 miliuns"}
+                    }
+                    100000000{
+                        one{"000 miliuns"}
+                        other{"000 miliuns"}
+                    }
+                    1000000000{
+                        one{"0 miliard"}
+                        other{"0 miliarg"}
+                    }
+                    10000000000{
+                        one{"00 miliarg"}
+                        other{"00 miliarg"}
+                    }
+                    100000000000{
+                        one{"000 miliarg"}
+                        other{"000 miliarg"}
+                    }
+                    1000000000000{
+                        one{"0 biliun"}
+                        other{"0 biliuns"}
+                    }
+                    10000000000000{
+                        one{"00 biliuns"}
+                        other{"00 biliuns"}
+                    }
+                    100000000000000{
+                        one{"000 biliuns"}
+                        other{"000 biliuns"}
+                    }
+                }
+            }
+            patternsShort{
+                currencyFormat{
+                    1000{
+                        one{"0m ¤"}
+                        other{"0m ¤"}
+                    }
+                    10000{
+                        one{"00m ¤"}
+                        other{"00m ¤"}
+                    }
+                    100000{
+                        one{"000m ¤"}
+                        other{"000m ¤"}
+                    }
+                    1000000{
+                        one{"0 Mln ¤"}
+                        other{"0 Mln ¤"}
+                    }
+                    10000000{
+                        one{"00 Mln ¤"}
+                        other{"00 Mln ¤"}
+                    }
+                    100000000{
+                        one{"000 Mln ¤"}
+                        other{"000 Mln ¤"}
+                    }
+                    1000000000{
+                        one{"0 Mlg ¤"}
+                        other{"0 Mlg ¤"}
+                    }
+                    10000000000{
+                        one{"00 Mlg ¤"}
+                        other{"00 Mlg ¤"}
+                    }
+                    100000000000{
+                        one{"000 Mlg ¤"}
+                        other{"000 Mlg ¤"}
+                    }
+                    1000000000000{
+                        one{"0 Bln ¤"}
+                        other{"0 Bln ¤"}
+                    }
+                    10000000000000{
+                        one{"00 Bln ¤"}
+                        other{"00 Bln ¤"}
+                    }
+                    100000000000000{
+                        one{"000 Bln ¤"}
+                        other{"000 Bln ¤"}
+                    }
+                }
+                decimalFormat{
+                    1000{
+                        one{"0m"}
+                        other{"0m"}
+                    }
+                    10000{
+                        one{"00m"}
+                        other{"00m"}
+                    }
+                    100000{
+                        one{"000m"}
+                        other{"000m"}
+                    }
+                    1000000{
+                        one{"0 Mln"}
+                        other{"0 Mln"}
+                    }
+                    10000000{
+                        one{"00 Mln"}
+                        other{"00 Mln"}
+                    }
+                    100000000{
+                        one{"000 Mln"}
+                        other{"000 Mln"}
+                    }
+                    1000000000{
+                        one{"0 Mlg"}
+                        other{"0 Mlg"}
+                    }
+                    10000000000{
+                        one{"00 Mlg"}
+                        other{"00 Mlg"}
+                    }
+                    100000000000{
+                        one{"000 Mlg"}
+                        other{"000 Mlg"}
+                    }
+                    1000000000000{
+                        one{"0 Bln"}
+                        other{"0 Bln"}
+                    }
+                    10000000000000{
+                        one{"00 Bln"}
+                        other{"00 Bln"}
+                    }
+                    100000000000000{
+                        one{"000 Bln"}
+                        other{"000 Bln"}
+                    }
+                }
             }
             symbols{
                 decimal{","}
-                exponential{"E"}
                 group{"."}
-                infinity{"∞"}
-                minusSign{"-"}
-                nan{"NaN"}
-                perMille{"‰"}
-                percentSign{"%"}
-                plusSign{"+"}
-                superscriptingExponent{"×"}
             }
         }
         minimalPairs{
@@ -36,7 +178,7 @@ lld{
             }
             plural{
                 one{"{0} de"}
-                other{"{0} dis"}
+                other{"{0} dis"}
             }
         }
     }
@@ -74,10 +216,6 @@ lld{
                 "GGGGGyyMMdd",
             }
             availableFormats{
-                Bh{"h B"}
-                Bhm{"h:mm B"}
-                Bhms{"h:mm:ss B"}
-                E{"ccc"}
                 EBhm{"E, h:mm B"}
                 EBhms{"E, h:mm:ss B"}
                 EHm{"E, HH:mm"}
@@ -90,21 +228,14 @@ lld{
                 GyMMMEd{"E, d MMM y G"}
                 GyMMMd{"d MMM y G"}
                 GyMd{"d.M.y GGGGG"}
-                H{"HH"}
-                Hm{"HH:mm"}
-                Hms{"HH:mm:ss"}
-                M{"L"}
                 MEd{"E, d.M."}
-                MMM{"LLL"}
                 MMMEd{"E, d. MMM"}
                 MMMMd{"d MMMM"}
                 MMMd{"d. MMM"}
                 Md{"d.M."}
-                d{"d"}
                 h{"hh a"}
                 hm{"hh:mm a"}
                 hms{"hh:mm:ss a"}
-                ms{"mm:ss"}
                 y{"y G"}
                 yyyy{"y G"}
                 yyyyM{"M.y GGGGG"}
@@ -118,21 +249,7 @@ lld{
                 yyyyQQQQ{"QQQQ y G"}
             }
             intervalFormats{
-                Bh{
-                    B{"h B – h B"}
-                    h{"h – h B"}
-                }
-                Bhm{
-                    B{"h:mm B – h:mm B"}
-                    h{"h:mm – h:mm B"}
-                    m{"h:mm – h:mm B"}
-                }
-                Gy{
-                    G{"G y – G y"}
-                    y{"G y–y"}
-                }
                 GyM{
-                    G{"GGGGG y-MM – GGGGG y-MM"}
                     M{"M.y – M.y GGGGG"}
                     y{"M.y – M.y GGGGG"}
                 }
@@ -201,10 +318,6 @@ lld{
                     M{"dd.MM. – dd.MM."}
                     d{"dd.MM. – dd.MM."}
                 }
-                d{
-                    d{"d–d"}
-                }
-                fallback{"{0} – {1}"}
                 h{
                     a{"h a – h a"}
                     h{"h–h a"}
@@ -261,18 +374,6 @@ lld{
             }
         }
         gregorian{
-            AmPmMarkers{
-                "AM",
-                "PM",
-            }
-            AmPmMarkersAbbr{
-                "AM",
-                "PM",
-            }
-            AmPmMarkersNarrow{
-                "AM",
-                "PM",
-            }
             DateTimePatterns{
                 "HH:mm:ss zzzz",
                 "HH:mm:ss z",
@@ -280,7 +381,7 @@ lld{
                 "HH:mm",
                 "EEEE, d MMMM 'dl' y",
                 "d MMMM y",
-                "dd MMM y",
+                "d MMM y",
                 "dd.MM.yy",
                 "{1}, {0}",
                 "{1} {0}",
@@ -304,14 +405,7 @@ lld{
                 "yMMMd",
                 "yyMMdd",
             }
-            appendItems{
-                Timezone{"{0} {1}"}
-            }
             availableFormats{
-                Bh{"h B"}
-                Bhm{"h:mm B"}
-                Bhms{"h:mm:ss B"}
-                E{"ccc"}
                 EBhm{"E, h:mm B"}
                 EBhms{"E, h:mm:ss B"}
                 EHm{"E, HH:mm"}
@@ -320,46 +414,31 @@ lld{
                 Ehm{"E, h:mm a"}
                 Ehms{"E, h:mm:ss a"}
                 Gy{"y G"}
-                GyMMM{"MMM y G"}
+                GyMMM{"LLL y G"}
                 GyMMMEd{"E, d MMM y G"}
                 GyMMMd{"d MMM y G"}
                 GyMd{"d.M.y GGGGG"}
-                H{"HH"}
-                Hm{"HH:mm"}
-                Hms{"HH:mm:ss"}
-                Hmsv{"HH:mm:ss v"}
-                Hmv{"HH:mm v"}
-                M{"L"}
                 MEd{"E, d.M."}
-                MMM{"LLL"}
                 MMMEd{"E, d MMM"}
                 MMMMW{
-                    one{"edema' W MMMM"}
-                    other{"edema' W MMMM"}
+                    one{"'edema' W MMMM"}
+                    other{"'edema' W MMMM"}
                 }
                 MMMMd{"d MMMM"}
                 MMMd{"d MMM"}
                 Md{"d.M."}
-                d{"d"}
-                h{"h a"}
-                hm{"h:mm a"}
-                hms{"h:mm:ss a"}
-                hmsv{"h:mm:ss a v"}
-                hmv{"h:mm a v"}
-                ms{"mm:ss"}
-                y{"y"}
                 yM{"MM.y"}
                 yMEd{"E, d.M.y"}
-                yMMM{"MMM y"}
+                yMMM{"LLL y"}
                 yMMMEd{"E, d MMM y"}
-                yMMMM{"MMMM y"}
+                yMMMM{"LLLL y"}
                 yMMMd{"d MMM y"}
                 yMd{"d.M.y"}
                 yQQQ{"QQQ y"}
                 yQQQQ{"QQQQ y"}
                 yw{
-                    one{"edema' w 'dl' Y"}
-                    other{"edema' w 'dl' Y"}
+                    one{"'edema' w 'dl' Y"}
+                    other{"'edema' w 'dl' Y"}
                 }
             }
             dayNames{
@@ -393,6 +472,15 @@ lld{
                     }
                 }
                 stand-alone{
+                    abbreviated{
+                        "dom",
+                        "lön",
+                        "mert",
+                        "merc",
+                        "jöb",
+                        "vën",
+                        "sab",
+                    }
                     narrow{
                         "D",
                         "L",
@@ -401,6 +489,15 @@ lld{
                         "J",
                         "V",
                         "S",
+                    }
+                    short{
+                        "dom",
+                        "lön",
+                        "mert",
+                        "merc",
+                        "jöb",
+                        "vën",
+                        "sab",
                     }
                 }
             }
@@ -431,28 +528,24 @@ lld{
                 stand-alone{
                     abbreviated{
                         afternoon1{"domisdé"}
-                        am{"AM"}
                         evening1{"sëra"}
                         midnight{"mesanöt"}
                         morning1{"doman da doman"}
                         night1{"nöt"}
-                        pm{"PM"}
                     }
                     wide{
                         afternoon1{"domisdé"}
-                        am{"AM"}
                         evening1{"sëra"}
                         midnight{"mesanöt"}
                         morning1{"doman"}
                         night1{"nöt"}
-                        pm{"PM"}
                     }
                 }
             }
             eras{
                 abbreviated{
                     "dan G.C.",
-                    "do G.C.",
+                    "AD",
                 }
                 abbreviated%variant{
                     "dan t.c.",
@@ -472,15 +565,6 @@ lld{
                 }
             }
             intervalFormats{
-                Bh{
-                    B{"h B – h B"}
-                    h{"h – h B"}
-                }
-                Bhm{
-                    B{"h:mm B – h:mm B"}
-                    h{"h:mm – h:mm B"}
-                    m{"h:mm – h:mm B"}
-                }
                 Gy{
                     G{"y G – y G"}
                     y{"y – y G"}
@@ -497,9 +581,9 @@ lld{
                     y{"E, d.M.y – E, d.M.y GGGGG"}
                 }
                 GyMMM{
-                    G{"MMM y G – MMM y G"}
-                    M{"MMM – MMM y G"}
-                    y{"MMM y – MMM y G"}
+                    G{"LLL y G – LLL y G"}
+                    M{"LLL – LLL y G"}
+                    y{"LLL y – LLL y G"}
                 }
                 GyMMMEd{
                     G{"E, d MMM y G – E, d MMM y G"}
@@ -519,20 +603,6 @@ lld{
                     d{"d.M.y – d.M.y GGGGG"}
                     y{"d.M.y – d.M.y GGGGG"}
                 }
-                H{
-                    H{"HH–HH"}
-                }
-                Hm{
-                    H{"HH:mm–HH:mm"}
-                    m{"HH:mm–HH:mm"}
-                }
-                Hmv{
-                    H{"HH:mm–HH:mm v"}
-                    m{"HH:mm–HH:mm v"}
-                }
-                Hv{
-                    H{"HH–HH v"}
-                }
                 M{
                     M{"M–M"}
                 }
@@ -540,45 +610,17 @@ lld{
                     M{"E, dd.MM. – E, dd.MM."}
                     d{"E, dd.MM. – E, dd.MM."}
                 }
-                MMM{
-                    M{"MMM–MMM"}
-                }
                 MMMEd{
-                    M{"E, d MMM – E, dd MMM"}
+                    M{"E, d MMM – E, d MMM"}
                     d{"E, d – E, d MMM"}
                 }
                 MMMd{
-                    M{"dd MMM – dd MMM"}
-                    d{"dd–dd MMM"}
+                    M{"d MMM – d MMM"}
+                    d{"d–d MMM"}
                 }
                 Md{
                     M{"dd.MM. – dd.MM."}
                     d{"dd.MM. – dd.MM."}
-                }
-                d{
-                    d{"d–d"}
-                }
-                fallback{"{0} – {1}"}
-                h{
-                    a{"h a – h a"}
-                    h{"h–h a"}
-                }
-                hm{
-                    a{"h:mm a – h:mm a"}
-                    h{"h:mm–h:mm a"}
-                    m{"h:mm–h:mm a"}
-                }
-                hmv{
-                    a{"h:mm a – h:mm a v"}
-                    h{"h:mm–h:mm a v"}
-                    m{"h:mm–h:mm a v"}
-                }
-                hv{
-                    a{"h a – h a v"}
-                    h{"h–h a v"}
-                }
-                y{
-                    y{"y–y"}
                 }
                 yM{
                     M{"MM.y – MM.y"}
@@ -590,22 +632,22 @@ lld{
                     y{"E, dd.MM.y – E, dd.MM.y"}
                 }
                 yMMM{
-                    M{"MMM–MMM y"}
-                    y{"MMM y – MMM y"}
+                    M{"LLL–LLL y"}
+                    y{"LLL y – LLL y"}
                 }
                 yMMMEd{
                     M{"E, d MMM – E, d MMM y"}
                     d{"E, d – E, d MMM y"}
-                    y{"E, d. MMM y – E, d. MMM y"}
+                    y{"E, d MMM y – E, d MMM y"}
                 }
                 yMMMM{
-                    M{"MMMM–MMMM y"}
-                    y{"MMMM y – MMMM y"}
+                    M{"LLLL–LLLL y"}
+                    y{"LLLL y – LLLL y"}
                 }
                 yMMMd{
-                    M{"dd MMM – dd MMM y"}
-                    d{"dd–dd MMM y"}
-                    y{"dd MMM y – dd MMM y"}
+                    M{"d MMM – d MMM y"}
+                    d{"d–d MMM y"}
+                    y{"d MMM y – d MMM y"}
                 }
                 yMd{
                     M{"dd.MM.y – dd.MM.y"}
@@ -619,15 +661,15 @@ lld{
                         "de jená",
                         "de forá",
                         "de merz",
-                        "d'aurí",
+                        "d’aurí",
                         "de ma",
                         "de jügn",
                         "de messé",
-                        "d'aost",
-                        "de set.",
-                        "d'oto.",
-                        "de nov.",
-                        "de dez.",
+                        "d’aost",
+                        "de set",
+                        "d’oto",
+                        "de nov",
+                        "de dez",
                     }
                     narrow{
                         "J",
@@ -644,18 +686,18 @@ lld{
                         "D",
                     }
                     wide{
-                        "jená",
-                        "forá",
-                        "merz",
-                        "aurí",
-                        "ma",
-                        "jügn",
-                        "messé",
-                        "aost",
-                        "setëmber",
-                        "otober",
-                        "novëmber",
-                        "dezëmber",
+                        "de jená",
+                        "de forá",
+                        "de merz",
+                        "d’aurí",
+                        "de ma",
+                        "de jügn",
+                        "de messé",
+                        "d’aost",
+                        "de setëmber",
+                        "d’otober",
+                        "de novëmber",
+                        "de dezëmber",
                     }
                 }
                 stand-alone{
@@ -668,10 +710,10 @@ lld{
                         "jügn",
                         "messé",
                         "aost",
-                        "set.",
-                        "oto.",
-                        "nov.",
-                        "dez.",
+                        "set",
+                        "oto",
+                        "nov",
+                        "dez",
                     }
                     narrow{
                         "J",
@@ -719,21 +761,21 @@ lld{
                     }
                 }
                 stand-alone{
-                    narrow{
-                        "1",
-                        "2",
-                        "3",
-                        "4",
+                    abbreviated{
+                        "T1",
+                        "T2",
+                        "T3",
+                        "T4",
                     }
                 }
             }
         }
     }
     delimiters{
-        alternateQuotationEnd{"’"}
-        alternateQuotationStart{"‘"}
-        quotationEnd{"”"}
-        quotationStart{"“"}
+        alternateQuotationEnd{"‘"}
+        alternateQuotationStart{"’"}
+        quotationEnd{"“"}
+        quotationStart{"”"}
     }
     fields{
         day{
@@ -800,51 +842,51 @@ lld{
         }
         fri{
             relative{
-                "-1"{"l'ultimo vëndres"}
+                "-1"{"l’ultimo vëndres"}
                 "0"{"chësc vëndres"}
                 "1"{"le vëndres che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"vëndres te {0} n'edema"}
+                    one{"vëndres te {0} n’edema"}
                     other{"vëndres te {0} edemes"}
                 }
                 past{
-                    one{"vëndres dan da {0} n'edema"}
+                    one{"vëndres dan da {0} n’edema"}
                     other{"vëndres dan da {0} edemes"}
                 }
             }
         }
         fri-narrow{
             relative{
-                "-1"{"l'ultimo vën"}
+                "-1"{"l’ultimo vën"}
                 "0"{"chësc vën"}
                 "1"{"le vën che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"vën te {0} n'ede."}
+                    one{"vën te {0} n’ede."}
                     other{"vën te {0} ede."}
                 }
                 past{
-                    one{"vën dan da {0} n'ede."}
+                    one{"vën dan da {0} n’ede."}
                     other{"vën dan da {0} ede."}
                 }
             }
         }
         fri-short{
             relative{
-                "-1"{"l'ultimo vën."}
+                "-1"{"l’ultimo vën."}
                 "0"{"chësc vën."}
                 "1"{"le vën. che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"vën. te {0} n'edema"}
+                    one{"vën. te {0} n’edema"}
                     other{"vën. te {0} edemes"}
                 }
                 past{
-                    one{"vën. dan da {0} n'edema"}
+                    one{"vën. dan da {0} n’edema"}
                     other{"vën. dan da {0} edemes"}
                 }
             }
@@ -856,11 +898,11 @@ lld{
             }
             relativeTime{
                 future{
-                    one{"te {0} n'ora"}
+                    one{"te {0} n’ora"}
                     other{"te {0} ores"}
                 }
                 past{
-                    one{"dan da {0} n'ora"}
+                    one{"dan da {0} n’ora"}
                     other{"dan da {0} ores"}
                 }
             }
@@ -935,51 +977,51 @@ lld{
         }
         mon{
             relative{
-                "-1"{"l'ultimo lönesc"}
+                "-1"{"ultimo lönesc"}
                 "0"{"chësc lönesc"}
                 "1"{"le lönesc che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"lönesc te {0} n'edema"}
+                    one{"lönesc te {0} n’edema"}
                     other{"lönesc te {0} edemes"}
                 }
                 past{
-                    one{"lönesc dan da {0} n'edema"}
+                    one{"lönesc dan da {0} n’edema"}
                     other{"lönesc dan da {0} edemes"}
                 }
             }
         }
         mon-narrow{
             relative{
-                "-1"{"l'ultimo lön"}
+                "-1"{"l’ultimo lön"}
                 "0"{"chësc lön"}
                 "1"{"le lön che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"lön te {0} n'ede."}
+                    one{"lön te {0} n’ede."}
                     other{"lön te {0} ede."}
                 }
                 past{
-                    one{"lön dan da {0} n'ede."}
+                    one{"lön dan da {0} n’ede."}
                     other{"lön dan da {0} ede."}
                 }
             }
         }
         mon-short{
             relative{
-                "-1"{"l'ultimo lön."}
+                "-1"{"l’ultimo lön."}
                 "0"{"chësc lön."}
                 "1"{"le lön. che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"lön. te {0} n'edema"}
+                    one{"lön. te {0} n’edema"}
                     other{"lön. te {0} edemes"}
                 }
                 past{
-                    one{"lön. dan da {0} n'edema"}
+                    one{"lön. dan da {0} n’edema"}
                     other{"lön. dan da {0} edemes"}
                 }
             }
@@ -987,7 +1029,7 @@ lld{
         month{
             dn{"mëis"}
             relative{
-                "-1"{"l'ultimo mëis"}
+                "-1"{"le mëis da denant"}
                 "0"{"chësc mëis"}
                 "1"{"le mëis che vëgn"}
             }
@@ -1004,21 +1046,11 @@ lld{
         }
         month-narrow{
             dn{"mëis"}
-            relativeTime{
-                future{
-                    one{"te {0} n mëis"}
-                    other{"te {0} mëisc"}
-                }
-                past{
-                    one{"dan da {0} n mëis"}
-                    other{"dan da {0} mëisc"}
-                }
-            }
         }
         month-short{
             dn{"mëis"}
             relative{
-                "-1"{"l'ultimo mëis"}
+                "-1"{"le mëis da denant"}
                 "0"{"chësc mëis"}
                 "1"{"le mëis che vëgn"}
             }
@@ -1079,51 +1111,51 @@ lld{
         }
         sat{
             relative{
-                "-1"{"l'ultima sabeda"}
+                "-1"{"l’ultima sabeda"}
                 "0"{"chësta sabeda"}
                 "1"{"la sabeda che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"sabeda te {0} n'edema"}
+                    one{"sabeda te {0} n’edema"}
                     other{"sabeda te {0} edemes"}
                 }
                 past{
-                    one{"sabeda dan da {0} n'edema"}
+                    one{"sabeda dan da {0} n’edema"}
                     other{"sabeda dan da {0} edemes"}
                 }
             }
         }
         sat-narrow{
             relative{
-                "-1"{"l'ultima sab"}
+                "-1"{"l’ultima sab"}
                 "0"{"chësta sab"}
                 "1"{"la sab che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"sab te {0} n'ede."}
+                    one{"sab te {0} n’ede."}
                     other{"sab te {0} ede."}
                 }
                 past{
-                    one{"sab dan da {0} n'ede."}
+                    one{"sab dan da {0} n’ede."}
                     other{"sab dan da {0} ede."}
                 }
             }
         }
         sat-short{
             relative{
-                "-1"{"l'ultima sab."}
+                "-1"{"l’ultima sab."}
                 "0"{"chësta sab."}
                 "1"{"la sab. che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"sab. te {0} n'edema"}
+                    one{"sab. te {0} n’edema"}
                     other{"sab. te {0} edemes"}
                 }
                 past{
-                    one{"sab. dan da {0} n'edema"}
+                    one{"sab. dan da {0} n’edema"}
                     other{"sab. dan da {0} edemes"}
                 }
             }
@@ -1172,13 +1204,13 @@ lld{
         }
         sun{
             relative{
-                "-1"{"l'ultima domënia"}
+                "-1"{"l’ultima domënia"}
                 "0"{"chësta domënia"}
                 "1"{"la domënia che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"domënia te {0} n'edema"}
+                    one{"domënia te {0} n’edema"}
                     other{"domënia te {0} edemes"}
                 }
                 past{
@@ -1195,7 +1227,7 @@ lld{
             }
             relativeTime{
                 future{
-                    one{"dom te {0} n'ede."}
+                    one{"dom te {0} n’ede."}
                     other{"dom te {0} ede."}
                 }
                 past{
@@ -1206,13 +1238,13 @@ lld{
         }
         sun-short{
             relative{
-                "-1"{"l'ultima dom."}
+                "-1"{"l’ultima dom."}
                 "0"{"chësta dom."}
                 "1"{"la dom. che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"dom. te {0} n'edema"}
+                    one{"dom. te {0} n’edema"}
                     other{"dom. te {0} edemes"}
                 }
                 past{
@@ -1223,153 +1255,153 @@ lld{
         }
         thu{
             relative{
-                "-1"{"l'ultima jöbia"}
+                "-1"{"l’ultima jöbia"}
                 "0"{"chësta jöbia"}
                 "1"{"la jöbia che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"jöbia te {0} n'edema"}
+                    one{"jöbia te {0} n’edema"}
                     other{"jöbia te {0} edemes"}
                 }
                 past{
-                    one{"jöbia dan da {0} n'edema"}
+                    one{"jöbia dan da {0} n’edema"}
                     other{"jöbia dan da {0} edemes"}
                 }
             }
         }
         thu-narrow{
             relative{
-                "-1"{"l'ultima jöb"}
+                "-1"{"l’ultima jöb"}
                 "0"{"chësta jöb"}
                 "1"{"la jöb che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"jöb te {0} n'ede."}
+                    one{"jöb te {0} n’ede."}
                     other{"jöb te {0} ede."}
                 }
                 past{
-                    one{"jöb dan da {0} n'ede."}
+                    one{"jöb dan da {0} n’ede."}
                     other{"jöb dan da {0} ede."}
                 }
             }
         }
         thu-short{
             relative{
-                "-1"{"l'ultima jöb."}
+                "-1"{"l’ultima jöb."}
                 "0"{"chësta jöb."}
                 "1"{"la jöb. che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"jöb. te {0} n'edema"}
+                    one{"jöb. te {0} n’edema"}
                     other{"jöb. te {0} edemes"}
                 }
                 past{
-                    one{"jöb. dan da {0} n'edema"}
+                    one{"jöb. dan da {0} n’edema"}
                     other{"jöb. dan da {0} edemes"}
                 }
             }
         }
         tue{
             relative{
-                "-1"{"l'ultimo mertesc"}
+                "-1"{"l’ultimo mertesc"}
                 "0"{"chësc mertesc"}
                 "1"{"le mertesc che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"mertesc te {0} n'edema"}
+                    one{"mertesc te {0} n’edema"}
                     other{"mertesc te {0} edemes"}
                 }
                 past{
-                    one{"mertesc dan da {0} n'edema"}
+                    one{"mertesc dan da {0} n’edema"}
                     other{"mertesc dan da {0} edemes"}
                 }
             }
         }
         tue-narrow{
             relative{
-                "-1"{"l'ultimo mert"}
+                "-1"{"l’ultimo mert"}
                 "0"{"chësc mert"}
                 "1"{"le mert che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"mert. te {0} n'ede."}
+                    one{"mert. te {0} n’ede."}
                     other{"mert. te {0} ede."}
                 }
                 past{
-                    one{"mert dan da {0} n'ede."}
+                    one{"mert dan da {0} n’ede."}
                     other{"mert dan da {0} ede."}
                 }
             }
         }
         tue-short{
             relative{
-                "-1"{"l'ultimo mert."}
+                "-1"{"l’ultimo mert."}
                 "0"{"chësc mert."}
                 "1"{"le mert. che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"mert. te {0} n'edema"}
+                    one{"mert. te {0} n’edema"}
                     other{"mert. te {0} edemes"}
                 }
                 past{
-                    one{"mert. dan da {0} n'edema"}
+                    one{"mert. dan da {0} n’edema"}
                     other{"mert. dan da {0} edemes"}
                 }
             }
         }
         wed{
             relative{
-                "-1"{"l'ultimo mercui"}
+                "-1"{"l’ultimo mercui"}
                 "0"{"chësc mercui"}
                 "1"{"le mercui che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"mercui te {0} n'edema"}
+                    one{"mercui te {0} n’edema"}
                     other{"mercui te {0} edemes"}
                 }
                 past{
-                    one{"mercui dan da {0} n'edema"}
+                    one{"mercui dan da {0} n’edema"}
                     other{"mercui dan da {0} edemes"}
                 }
             }
         }
         wed-narrow{
             relative{
-                "-1"{"l'ultimo merc"}
+                "-1"{"l’ultimo merc"}
                 "0"{"chësc merc"}
                 "1"{"le merc che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"merc te {0} n'ede."}
+                    one{"merc te {0} n’ede."}
                     other{"merc te {0} ede."}
                 }
                 past{
-                    one{"merc dan da {0} n'ede."}
+                    one{"merc dan da {0} n’ede."}
                     other{"merc dan da {0} ede."}
                 }
             }
         }
         wed-short{
             relative{
-                "-1"{"l'ultimo merc."}
+                "-1"{"l’ultimo merc."}
                 "0"{"chësc merc."}
                 "1"{"le merc. che vëgn"}
             }
             relativeTime{
                 future{
-                    one{"merc. te {0} n'edema"}
+                    one{"merc. te {0} n’edema"}
                     other{"merc. te {0} edemes"}
                 }
                 past{
-                    one{"merc. dan da {0} n'edema"}
+                    one{"merc. dan da {0} n’edema"}
                     other{"merc. dan da {0} edemes"}
                 }
             }
@@ -1377,34 +1409,24 @@ lld{
         week{
             dn{"edema"}
             relative{
-                "-1"{"l'edema da denant"}
+                "-1"{"l’edema da denant"}
                 "0"{"chësta edema"}
-                "1"{"l'edema che vëgn"}
+                "1"{"l’edema che vëgn"}
             }
-            relativePeriod{"l'edema dl {0}"}
+            relativePeriod{"l’edema dl {0}"}
             relativeTime{
                 future{
-                    one{"te {0} n'edema"}
+                    one{"te {0} n’edema"}
                     other{"te {0} edemes"}
                 }
                 past{
-                    one{"dan da {0} n'edema"}
+                    one{"dan da {0} n’edema"}
                     other{"dan da {0} edemes"}
                 }
             }
         }
         week-narrow{
             dn{"ede"}
-            relativeTime{
-                future{
-                    one{"te {0} n'ede."}
-                    other{"te {0} ede."}
-                }
-                past{
-                    one{"dan da {0} n'ede."}
-                    other{"dan da {0} ede."}
-                }
-            }
         }
         week-short{
             dn{"ede."}
@@ -1415,11 +1437,11 @@ lld{
             }
             relativeTime{
                 future{
-                    one{"te {0} n'ede."}
+                    one{"te {0} n’ede."}
                     other{"te {0} ede."}
                 }
                 past{
-                    one{"dan da {0} n'ede."}
+                    one{"dan da {0} n’ede."}
                     other{"dan da {0} ede."}
                 }
             }
@@ -1431,10 +1453,10 @@ lld{
             dn{"ede. dl mëis"}
         }
         weekday{
-            dn{"de dl'edema"}
+            dn{"de dl’edema"}
         }
         weekday-short{
-            dn{"de dl'ede."}
+            dn{"de dl’ede."}
         }
         weekdayOfMonth{
             dn{"de dl mëis"}
@@ -1445,9 +1467,9 @@ lld{
         year{
             dn{"ann"}
             relative{
-                "-1"{"l'ann passé"}
+                "-1"{"l’ann passé"}
                 "0"{"chësc ann"}
-                "1"{"l'ann che vëgn"}
+                "1"{"l’ann che vëgn"}
             }
             relativeTime{
                 future{
@@ -1476,9 +1498,9 @@ lld{
         year-short{
             dn{"ann"}
             relative{
-                "-1"{"l'ann passé"}
+                "-1"{"l’ann passé"}
                 "0"{"chësc ann"}
-                "1"{"l'ann che vëgn"}
+                "1"{"l’ann che vëgn"}
             }
             relativeTime{
                 future{
@@ -1502,38 +1524,28 @@ lld{
         or{
             2{"{0} o {1}"}
             end{"{0} o {1}"}
-            middle{"{0}, {1}"}
-            start{"{0}, {1}"}
+        }
+        or-narrow{
+            2{"{0} o {1}"}
+            end{"{0} o {1}"}
+        }
+        or-short{
+            2{"{0} o {1}"}
+            end{"{0} o {1}"}
         }
         standard{
             2{"{0} y {1}"}
             end{"{0} y {1}"}
-            middle{"{0}, {1}"}
-            start{"{0}, {1}"}
         }
         standard-short{
             2{"{0} y {1}"}
             end{"{0} y {1}"}
-            middle{"{0}, {1}"}
-            start{"{0}, {1}"}
         }
         unit{
             2{"{0} y {1}"}
-            end{"{0}, {1}"}
-            middle{"{0}, {1}"}
-            start{"{0}, {1}"}
-        }
-        unit-narrow{
-            2{"{0}, {1}"}
-            end{"{0}, {1}"}
-            middle{"{0}, {1}"}
-            start{"{0}, {1}"}
         }
         unit-short{
             2{"{0} y {1}"}
-            end{"{0}, {1}"}
-            middle{"{0}, {1}"}
-            start{"{0}, {1}"}
         }
     }
     measurementSystemNames{
